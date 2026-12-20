@@ -1,16 +1,75 @@
-# React + Vite
+WanderWay 🌍
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Discover more. Wander further.
 
-Currently, two official plugins are available:
+WanderWay is a modern travel discovery platform designed to inspire exploration, help travelers discover extraordinary destinations, and make planning their next adventure easier.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✨ About the Project
 
-## React Compiler
+WanderWay aims to bring destination discovery and travel inspiration together through an engaging, visually rich, and user-friendly experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project is being built with a focus on modern UI design, responsive layouts, and interactive features.
 
-## Expanding the ESLint configuration
+🚀 Planned Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Explore destinations from around the world.
+
+Discover unique travel experiences.
+
+Detailed destination guides.
+
+Search and filter destinations.
+
+Save favourite destinations.
+
+Interactive trip planner.
+
+Responsive design across devices.
+
+🛠️ Tech Stack
+
+React
+
+JavaScript
+
+Tailwind CSS
+
+Vite
+
+GSAP
+
+💻 Getting Started
+
+Prerequisites
+
+Node.js
+
+npm
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/vineshkumar553/Wanderway.git
+
+Navigate to the project directory:
+
+cd Wanderway
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+📌 Project Status
+
+Currently under development.
+
+🎯 Vision
+
+To create a travel platform that makes discovering new places exciting and encourages people to explore beyond the familiar.
+
+Made with curiosity and a passion for exploration.
