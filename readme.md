@@ -6,7 +6,7 @@ A modern travel discovery platform designed to inspire exploration, help travele
 
 🌐 Live Demo
 
-Explore WanderWay
+Explore WanderWay →
 
 ✨ About the Project
 
@@ -50,19 +50,19 @@ npm
 
 Installation
 
-Clone the repository:
+1. Clone the repository:
 
 git clone https://github.com/vineshkumar553/Wanderway.git
 
-Navigate to the project directory:
+2. Navigate to the project directory:
 
 cd Wanderway
 
-Install dependencies:
+3. Install dependencies:
 
 npm install
 
-Start the development server:
+4. Start the development server:
 
 npm run dev
 
@@ -70,4 +70,4 @@ npm run dev
 
 Currently under development.
 
-Made with curiosity and a passion for exploration.
+Made with curiosity and a passion for exploration. 🌍
