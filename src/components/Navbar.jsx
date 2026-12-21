@@ -1,7 +1,10 @@
 import { useEffect, useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 
 function Navbar() {
     const [isOpen, setIsOpen] = useState(false)
+    const location = useLocation()
+    const isExplorePage = location.pathname === '/explore'
 
     const closeSidebar = () => {
         setIsOpen(false)
@@ -33,7 +36,7 @@ function Navbar() {
 
     const navLinks = [
         { name: 'Home', href: '/', number: '01' },
-        { name: 'Explore', href: '#explore', number: '02' },
+        { name: 'Explore', href: '/explore', number: '02' },
         { name: 'Plan a Trip', href: '#plan', number: '03' },
         { name: 'About', href: '#about', number: '04' },
     ]
@@ -47,36 +50,49 @@ function Navbar() {
     const iconClasses =
         'flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-background text-base text-primary transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5'
 
+    const isActive = (href) => location.pathname === href
+
     return (
         <>
             {/* Navbar */}
 
-            <nav className="absolute left-0 top-0 z-[100] w-full border-b border-primary/15 bg-transparent">
+            <nav className={`absolute left-0 top-0 z-[100] w-full border-b border-primary/15 ${
+                isExplorePage ? 'bg-[#E9E4DA]' : 'bg-transparent'
+            }`}>
 
                 <div className="mx-auto flex h-[76px] w-full max-w-[1440px] items-center justify-between px-[60px] max-[1023px]:px-[35px] max-[600px]:h-[68px] max-[600px]:px-[21px]">
 
                     {/* Logo */}
 
-                    <a href="/" className={logoClasses}>
+                    <Link to="/" className={logoClasses}>
                         WanderWay
-                    </a>
+                    </Link>
 
                     {/* Desktop Navigation */}
 
                     <ul className="flex items-center gap-[36px] max-[1023px]:hidden">
 
-                        {navLinks.map((link, index) => (
+                        {navLinks.map((link) => (
                             <li key={link.name}>
-                                <a
-                                    href={link.href}
-                                    className={`relative inline-block py-3 font-body text-[12px] font-semibold transition-colors duration-300 hover:text-primary ${
-                                        index === 0
-                                            ? 'text-primary after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-accent after:content-[""]'
-                                            : 'text-muted'
-                                    }`}
-                                >
-                                    {link.name}
-                                </a>
+                                {link.href.startsWith('/') ? (
+                                    <Link
+                                        to={link.href}
+                                        className={`relative inline-block py-3 font-body text-[12px] font-semibold transition-colors duration-300 hover:text-primary ${
+                                            isActive(link.href)
+                                                ? 'text-primary after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-accent after:content-[""]'
+                                                : 'text-muted'
+                                        }`}
+                                    >
+                                        {link.name}
+                                    </Link>
+                                ) : (
+                                    <a
+                                        href={link.href}
+                                        className="relative inline-block py-3 font-body text-[12px] font-semibold text-muted transition-colors duration-300 hover:text-primary"
+                                    >
+                                        {link.name}
+                                    </a>
+                                )}
                             </li>
                         ))}
 
@@ -99,7 +115,11 @@ function Navbar() {
                         onClick={() => setIsOpen(true)}
                         aria-label="Open navigation"
                         aria-expanded={isOpen}
-                        className={`hidden h-[44px] w-[44px] flex-col items-center justify-center gap-[6px] rounded-full border border-primary/30 bg-primary/5 transition-all duration-200 hover:bg-accent/10 max-[1023px]:flex ${
+                        className={`hidden h-[44px] w-[44px] flex-col items-center justify-center gap-[6px] rounded-full border border-primary/30 transition-all duration-200 max-[1023px]:flex ${
+                            isExplorePage
+                                ? 'bg-[#E9E4DA] hover:bg-[#DDD7CC]'
+                                : 'bg-primary/5 hover:bg-accent/10'
+                        } ${
                             isOpen ? 'pointer-events-none opacity-0' : 'opacity-100'
                         }`}
                     >
@@ -118,7 +138,9 @@ function Navbar() {
                 onClick={closeSidebar}
                 aria-label="Close menu"
                 tabIndex={isOpen ? 0 : -1}
-                className={`fixed inset-0 z-[200] h-full w-full border-0 bg-text/40 p-0 backdrop-blur-[5px] transition-[opacity,visibility] duration-[350ms] ${
+                className={`fixed inset-0 z-[200] h-full w-full border-0 bg-text/40 p-0 transition-[opacity,visibility] duration-[350ms] ${
+                    isExplorePage ? '' : 'backdrop-blur-[5px]'
+                } ${
                     isOpen
                         ? 'visible pointer-events-auto opacity-100'
                         : 'invisible pointer-events-none opacity-0'
@@ -130,7 +152,11 @@ function Navbar() {
             <aside
                 aria-hidden={!isOpen}
                 inert={!isOpen}
-                className={`fixed right-0 top-0 z-[201] flex h-screen h-[100dvh] w-[min(420px,88vw)] flex-col overflow-y-auto border-l border-primary/15 bg-background/95 p-[34px] shadow-[-15px_0_50px_rgba(32,44,53,0.12)] backdrop-blur-2xl transition-transform duration-[400ms] [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none max-[600px]:px-[22px] max-[600px]:py-[26px] ${
+                className={`fixed right-0 top-0 z-[201] flex h-screen h-[100dvh] w-[min(420px,88vw)] flex-col overflow-y-auto border-l border-primary/15 p-[34px] shadow-[-15px_0_50px_rgba(32,44,53,0.12)] transition-transform duration-[400ms] [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none max-[600px]:px-[22px] max-[600px]:py-[26px] ${
+                    isExplorePage
+                        ? 'bg-[#E9E4DA]'
+                        : 'bg-background/95 backdrop-blur-2xl'
+                } ${
                     isOpen
                         ? 'visible translate-x-0'
                         : 'invisible translate-x-[105%]'
@@ -141,13 +167,13 @@ function Navbar() {
 
                 <div className="flex shrink-0 items-center justify-between">
 
-                    <a
-                        href="/"
+                    <Link
+                        to="/"
                         onClick={closeSidebar}
                         className="font-heading text-[36px] leading-none tracking-[-1px] text-primary no-underline"
                     >
                         WanderWay
-                    </a>
+                    </Link>
 
                     <button
                         type="button"
@@ -171,31 +197,49 @@ function Navbar() {
 
                     <ul className="flex flex-col gap-3">
 
-                        {navLinks.map((link, index) => (
+                        {navLinks.map((link) => (
                             <li key={link.name}>
-                                <a
-                                    href={link.href}
-                                    onClick={closeSidebar}
-                                    className={`group flex min-h-[64px] items-center justify-between gap-[18px] rounded-[12px] border px-[17px] py-[14px] font-heading text-[27px] no-underline transition-all duration-300 max-[600px]:min-h-[60px] max-[600px]:text-[25px] ${
-                                        index === 0
-                                            ? 'border-accent/40 bg-accent/10 text-primary shadow-sm'
-                                            : 'border-primary/10 bg-white/40 text-text hover:border-accent/50 hover:bg-white/70'
-                                    }`}
-                                >
+                                {link.href.startsWith('/') ? (
+                                    <Link
+                                        to={link.href}
+                                        onClick={closeSidebar}
+                                        className={`group flex min-h-[64px] items-center justify-between gap-[18px] rounded-[12px] border px-[17px] py-[14px] font-heading text-[27px] no-underline transition-all duration-300 max-[600px]:min-h-[60px] max-[600px]:text-[25px] ${
+                                            isActive(link.href)
+                                                ? 'border-accent/40 bg-accent/10 text-primary shadow-sm'
+                                                : 'border-primary/10 bg-white/40 text-text hover:border-accent/50 hover:bg-white/70'
+                                        }`}
+                                    >
 
-                                    <span className="transition-transform duration-300 group-hover:translate-x-1">
-                                        {link.name}
-                                    </span>
+                                        <span className="transition-transform duration-300 group-hover:translate-x-1">
+                                            {link.name}
+                                        </span>
 
-                                    <span className={`font-body text-[11px] font-semibold tracking-[1px] ${
-                                        index === 0
-                                            ? 'text-accent'
-                                            : 'text-muted'
-                                    }`}>
-                                        {link.number}
-                                    </span>
+                                        <span className={`font-body text-[11px] font-semibold tracking-[1px] ${
+                                            isActive(link.href)
+                                                ? 'text-accent'
+                                                : 'text-muted'
+                                        }`}>
+                                            {link.number}
+                                        </span>
 
-                                </a>
+                                    </Link>
+                                ) : (
+                                    <a
+                                        href={link.href}
+                                        onClick={closeSidebar}
+                                        className="group flex min-h-[64px] items-center justify-between gap-[18px] rounded-[12px] border border-primary/10 bg-white/40 px-[17px] py-[14px] font-heading text-[27px] text-text no-underline transition-all duration-300 hover:border-accent/50 hover:bg-white/70 max-[600px]:min-h-[60px] max-[600px]:text-[25px]"
+                                    >
+
+                                        <span className="transition-transform duration-300 group-hover:translate-x-1">
+                                            {link.name}
+                                        </span>
+
+                                        <span className="font-body text-[11px] font-semibold tracking-[1px] text-muted">
+                                            {link.number}
+                                        </span>
+
+                                    </a>
+                                )}
                             </li>
                         ))}
 
