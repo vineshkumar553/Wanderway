@@ -141,6 +141,9 @@
 .primary-btn:hover .primary-btn-icon {
   transform: translate(2px, -2px);
 }
+input[type="search"]::-webkit-search-cancel-button {
+    cursor: pointer;
+}
 
 /* Responsive */
 

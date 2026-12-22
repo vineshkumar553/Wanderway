@@ -6,10 +6,50 @@ import { useState } from "react"
 
 function Explore() {
     const [search, setSearch] = useState("")
-    const filtereddestinations = destinations.filter((destination) =>
-    destination.name.toLowerCase().includes(search.toLowerCase()) || destination.country.toLowerCase().includes(search.toLowerCase()))
+    const [selectedCategory, setSelectedCategory] = useState("All")
+    const [selectedRegion, setSelectedRegion] = useState("All")
 
-    const categories = ['All', 'Beaches', 'Mountains', 'Cities', 'Adventure', 'Nature']
+    const filteredDestinations = destinations.filter((destination) => {
+        const matchesSearch =
+            destination.name.toLowerCase().includes(search.toLowerCase()) ||
+            destination.country.toLowerCase().includes(search.toLowerCase())
+
+        const matchesCategory =
+            selectedCategory === "All" ||
+            destination.category === selectedCategory
+
+        const matchesRegion =
+            selectedRegion === "All" ||
+            destination.region === selectedRegion
+
+        return matchesSearch && matchesCategory && matchesRegion
+    })
+
+    const categories = [
+        "All",
+        "Cultural",
+        "City",
+        "Coastal",
+        "Mountain",
+        "Nature",
+        "Winter",
+        "Arctic",
+        "Adventure",
+        "Desert",
+        "Stargazing",
+        "Marine"
+    ]
+    const regions = [
+        "All",
+        "Asia",
+        "Europe",
+        "Europe & Asia",
+        "Africa",
+        "North America",
+        "South America",
+        "Oceania"
+    ]
+
 
     return (
         <>
@@ -122,7 +162,7 @@ function Explore() {
                                     aria-hidden="true"
                                     viewBox="0 0 24 24"
                                     fill="none"
-                                    className="h-[19px] w-[19px] shrink-0 text-primary"
+                                    className="h-[19px] w-[19px] shrink-0 text-primary "
                                 >
                                     <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" strokeWidth="1.6" />
                                     <path d="m16 16 4.2 4.2" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
@@ -135,9 +175,7 @@ function Explore() {
                                     onChange={(e) => setSearch(e.target.value)}
                                     className="h-full min-w-0 flex-1 bg-transparent py-4 font-body text-xs text-text outline-none placeholder:text-muted sm:text-sm"
                                 />
-                                <span className="hidden font-body text-[9px] font-bold tracking-[0.14em] text-primary/70 sm:block">
-                                    ↵
-                                </span>
+                               
                             </div>
                         </div>
 
@@ -147,8 +185,9 @@ function Explore() {
                                     <button
                                         key={category}
                                         type="button"
-                                        aria-pressed={index === 0}
-                                        className={`min-h-[39px] border px-4 font-body text-[10px] font-semibold transition-all duration-300 hover:-translate-y-0.5 sm:px-[18px] sm:text-[11px] ${index === 0
+                                        aria-pressed={selectedCategory === category}
+                                        onClick={() => setSelectedCategory(category)}
+                                        className={`min-h-[39px] border px-4 font-body text-[10px] font-semibold transition-all duration-300 hover:-translate-y-0.5 sm:px-[18px] sm:text-[11px] ${selectedCategory === category
                                             ? 'border-primary bg-primary text-white'
                                             : 'border-primary/20 bg-white/35 text-muted hover:border-primary/50 hover:bg-white/70 hover:text-primary'
                                             }`}
@@ -158,28 +197,35 @@ function Explore() {
                                 ))}
                             </div>
 
-                            <button
-                                type="button"
-                                aria-label="Select a region"
-                                className="group flex min-h-[46px] shrink-0 items-center justify-between gap-8 border border-primary/20 bg-white/35 px-4 text-left transition-colors duration-300 hover:border-primary/50 hover:bg-white/70 sm:min-w-[190px]"
-                            >
-                                <span>
-                                    <span className="block font-body text-[8px] font-bold tracking-[0.15em] text-muted">
-                                        EXPLORE BY REGION
-                                    </span>
-                                    <span className="mt-0.5 block font-body text-[11px] font-semibold text-text">
-                                        All regions
-                                    </span>
-                                </span>
+                            <div className="relative w-full sm:w-[210px]">
+                                <select
+                                    aria-label="Select a region"
+                                    value={selectedRegion}
+                                    onChange={(e) => setSelectedRegion(e.target.value)}
+                                    className="min-h-[46px] w-full cursor-pointer appearance-none border border-primary/20 bg-white/50 px-4 pr-10 font-body text-[11px] font-semibold tracking-wide text-text outline-none transition-all duration-300 hover:border-primary/50 hover:bg-white/80 focus:border-primary focus:bg-white"
+                                >
+                                    {regions.map((region) => (
+                                        <option key={region} value={region}>
+                                            {region === "All" ? "All regions" : region}
+                                        </option>
+                                    ))}
+                                </select>
+
                                 <svg
                                     aria-hidden="true"
                                     viewBox="0 0 16 16"
                                     fill="none"
-                                    className="h-4 w-4 text-primary transition-transform duration-300 group-hover:translate-y-0.5"
+                                    className="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-primary"
                                 >
-                                    <path d="m3.5 6 4.5 4 4.5-4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+                                    <path
+                                        d="m3.5 6 4.5 4 4.5-4"
+                                        stroke="currentColor"
+                                        strokeWidth="1.4"
+                                        strokeLinecap="round"
+                                        strokeLinejoin="round"
+                                    />
                                 </svg>
-                            </button>
+                            </div>
                         </div>
                     </div>
                 </section>
@@ -191,14 +237,28 @@ function Explore() {
                         </h2>
 
                         <div className="grid grid-cols-1 gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-                            {filtereddestinations.map((destination) => {
-                                return (
+                            {filteredDestinations.length > 0 ? (
+                                filteredDestinations.map((destination) => (
                                     <DestinationCard
                                         key={destination.id}
                                         destination={destination}
                                     />
-                                )
-                            })}
+                                ))
+                            ) : (
+                                <div className="col-span-full flex flex-col items-center justify-center py-20 text-center">
+                                    <p className="mb-3 font-body text-[10px] font-bold uppercase tracking-[0.2em] text-primary">
+                                        No Results
+                                    </p>
+
+                                    <h3 className="font-heading text-3xl text-text sm:text-4xl">
+                                        No destinations found.
+                                    </h3>
+
+                                    <p className="mt-3 max-w-sm font-body text-sm leading-7 text-muted">
+                                        Try adjusting your search or filters to discover something new.
+                                    </p>
+                                </div>
+                            )}
                         </div>
 
                     </div>
