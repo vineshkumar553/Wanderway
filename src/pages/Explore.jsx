@@ -1,7 +1,14 @@
 import Navbar from "../components/Navbar"
 import Footer from "../components/Sitefooter"
+import destinations from "../data/destinations"
+import DestinationCard from "../components/Destinationcard"
+import { useState } from "react"
 
 function Explore() {
+    const [search, setSearch] = useState("")
+    const filtereddestinations = destinations.filter((destination) =>
+    destination.name.toLowerCase().includes(search.toLowerCase()) || destination.country.toLowerCase().includes(search.toLowerCase()))
+
     const categories = ['All', 'Beaches', 'Mountains', 'Cities', 'Adventure', 'Nature']
 
     return (
@@ -124,6 +131,8 @@ function Explore() {
                                     type="search"
                                     aria-label="Search destinations"
                                     placeholder="Where would you like to go?"
+                                    value={search}
+                                    onChange={(e) => setSearch(e.target.value)}
                                     className="h-full min-w-0 flex-1 bg-transparent py-4 font-body text-xs text-text outline-none placeholder:text-muted sm:text-sm"
                                 />
                                 <span className="hidden font-body text-[9px] font-bold tracking-[0.14em] text-primary/70 sm:block">
@@ -139,11 +148,10 @@ function Explore() {
                                         key={category}
                                         type="button"
                                         aria-pressed={index === 0}
-                                        className={`min-h-[39px] border px-4 font-body text-[10px] font-semibold transition-all duration-300 hover:-translate-y-0.5 sm:px-[18px] sm:text-[11px] ${
-                                            index === 0
-                                                ? 'border-primary bg-primary text-white'
-                                                : 'border-primary/20 bg-white/35 text-muted hover:border-primary/50 hover:bg-white/70 hover:text-primary'
-                                        }`}
+                                        className={`min-h-[39px] border px-4 font-body text-[10px] font-semibold transition-all duration-300 hover:-translate-y-0.5 sm:px-[18px] sm:text-[11px] ${index === 0
+                                            ? 'border-primary bg-primary text-white'
+                                            : 'border-primary/20 bg-white/35 text-muted hover:border-primary/50 hover:bg-white/70 hover:text-primary'
+                                            }`}
                                     >
                                         {category}
                                     </button>
@@ -173,6 +181,26 @@ function Explore() {
                                 </svg>
                             </button>
                         </div>
+                    </div>
+                </section>
+                <section className="py-20 sm:py-24">
+                    <div className="page-container">
+
+                        <h2 className="mb-12 font-serif text-4xl text-[#202C35] sm:text-5xl">
+                            Explore Destinations
+                        </h2>
+
+                        <div className="grid grid-cols-1 gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+                            {filtereddestinations.map((destination) => {
+                                return (
+                                    <DestinationCard
+                                        key={destination.id}
+                                        destination={destination}
+                                    />
+                                )
+                            })}
+                        </div>
+
                     </div>
                 </section>
             </main>
