@@ -7,12 +7,12 @@ const heroContainerClasses = "page-container [--container-width:1320px] [--page-
 function Home() {
     return (
         <>
-            <Navbar />
+            <Navbar variant="home" />
 
             <main>
                 {/* Hero Section */}
 
-                <section className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-[#F1EEE7] pt-[90px] text-[#202C35] md:pt-[100px]">
+                <section className="relative flex min-h-[min(900px,100svh)] flex-col justify-between overflow-hidden bg-[#F1EEE7] pt-[68px] text-text md:pt-[76px]">
 
                     <style>{`
         @keyframes beyond-reveal {
@@ -37,149 +37,76 @@ function Home() {
         }
     `}</style>
 
-                    {/* Background Details */}
+                    <div className={`${heroContainerClasses} relative z-10 flex w-full flex-1 flex-col justify-center py-12 sm:py-16 md:py-20`}>
+                        <div className="grid gap-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(280px,0.8fr)] lg:items-end lg:gap-16">
+                            <div>
+                                <div className="beyond-reveal mb-7 flex flex-col items-start gap-3 sm:mb-8 sm:flex-row sm:items-center sm:gap-5">
+                                    <span className="text-[8px] font-extrabold tracking-[0.2em] text-primary sm:text-[9px] sm:tracking-[0.25em]">
+                                        THE WORLD DOESN'T END
+                                    </span>
+                                    <span className="hidden h-px w-10 bg-primary/40 sm:block" />
+                                    <span className="text-[8px] font-extrabold tracking-[0.2em] text-muted sm:text-[9px] sm:tracking-[0.25em]">
+                                        WHERE THE MAP DOES
+                                    </span>
+                                </div>
 
-                    <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+                                <h1 className="beyond-reveal beyond-delay-1 select-none whitespace-nowrap font-heading text-[clamp(4.5rem,18vw,13rem)] font-normal leading-[0.82] tracking-[-0.06em] text-primary sm:text-[clamp(6rem,13vw,13rem)]">
+                                    BEYOND
+                                </h1>
+                            </div>
 
-                        <div
-                            className="absolute inset-0 opacity-[0.06] md:opacity-[0.12]"
-                            style={{
-                                backgroundImage: "linear-gradient(to right, #315C75 1px, transparent 1px), linear-gradient(to bottom, #315C75 1px, transparent 1px)",
-                                backgroundSize: "90px 90px"
-                            }}
-                        />
-
-                        <div className="absolute left-1/2 top-0 hidden h-full w-px bg-primary/[0.08] md:block" />
-
-                        <div className="absolute right-[8%] top-[20%] hidden h-40 w-40 rounded-full border border-primary/[0.12] md:block" />
-
-                        <div className="absolute right-[11%] top-[24%] hidden h-28 w-28 rounded-full border border-primary/[0.12] md:block" />
-
-                    </div>
-
-                    {/* Top Editorial Information */}
-
-                    <div className="relative z-10">
-
-                        <div className={`${heroContainerClasses} flex items-center justify-between`}>
-
-                            <span className="text-[8px] font-bold tracking-[0.16em] text-muted sm:text-[9px] sm:tracking-[0.2em]">
-                                01 / EXPLORE THE UNKNOWN
-                            </span>
-
-                        </div>
-
-                    </div>
-
-                    {/* Main Hero Content */}
-
-                    <div className={`${heroContainerClasses} relative z-10 my-auto py-14 md:py-20 max-[600px]:py-12`}>
-
-                        <div className="beyond-reveal mb-8 flex flex-col items-start gap-3 sm:mb-8 sm:flex-row sm:items-center sm:gap-5 max-[600px]:mb-9">
-
-                            <span className="text-[8px] font-extrabold tracking-[0.2em] text-primary sm:text-[9px] sm:tracking-[0.25em]">
-                                THE WORLD DOESN'T END
-                            </span>
-
-                            <span className="hidden h-px w-12 bg-primary/40 sm:block" />
-
-                            <span className="text-[8px] font-extrabold tracking-[0.2em] text-muted sm:text-[9px] sm:tracking-[0.25em]">
-                                WHERE THE MAP DOES
-                            </span>
-
-                        </div>
-
-                        <div className="relative">
-
-                            <h1 className="beyond-reveal beyond-delay-1 select-none whitespace-nowrap font-heading text-[clamp(3.5rem,18vw,17rem)] font-normal leading-[0.9] tracking-[-0.055em] text-primary sm:text-[clamp(6rem,18vw,17rem)] md:leading-[0.72] max-[600px]:tracking-[-0.045em]">
-                                BEYOND
-                            </h1>
-
-                            <span className="pointer-events-none absolute -right-1 top-[-30px] hidden font-body text-[9px] font-bold tracking-[0.2em] text-muted md:block">
-                                KEEP WANDERING ↗
-                            </span>
-
-                        </div>
-
-                        {/* Supporting Content */}
-
-                        <div className="beyond-reveal beyond-delay-2 mt-12 flex flex-col justify-between gap-11 sm:mt-12 md:mt-16 md:flex-row md:items-end max-[600px]:mt-14 max-[600px]:gap-12">
-
-                            <div className="max-w-sm">
-
-                                <p className="text-xs leading-6 text-muted sm:text-sm sm:leading-7 md:text-base md:leading-8">
+                            <div className="beyond-reveal beyond-delay-2 max-w-md lg:pb-2">
+                                <span className="mb-6 block h-px w-10 bg-primary/45" />
+                                <p className="text-sm leading-7 text-text/75 sm:text-base sm:leading-8">
                                     Find extraordinary destinations, follow your curiosity and discover experiences beyond the ordinary.
                                 </p>
-
                                 <Link
                                     to="/explore"
-                                    className="group mt-6 inline-flex items-center gap-4 border-b border-primary pb-3 text-[10px] font-extrabold tracking-[0.08em] text-primary transition-all duration-300 hover:gap-8 sm:mt-8 sm:text-xs"
+                                    className="group mt-7 inline-flex min-h-12 items-center gap-4 rounded-full border border-primary bg-primary px-6 py-3 text-[10px] font-extrabold tracking-[0.12em] text-[#F1EEE7] transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-dark hover:bg-accent-dark sm:mt-8 sm:text-xs motion-reduce:transition-none"
                                 >
-                                EXPLORE DESTINATIONS
-
-                                <span className="text-lg transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
-                                    ↗
-                                </span>
-
-                            </Link>
-
+                                    EXPLORE DESTINATIONS
+                                    <span className="text-lg transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 motion-reduce:transition-none">
+                                        ↗
+                                    </span>
+                                </Link>
+                            </div>
                         </div>
 
-                        <div className="beyond-reveal beyond-delay-3 flex items-end justify-between gap-5 md:gap-14">
-
+                        <div className="beyond-reveal beyond-delay-3 mt-12 flex flex-col items-start justify-between gap-5 border-t border-primary/20 pt-5 sm:mt-16 sm:flex-row sm:items-end sm:pt-6">
                             <div>
-
                                 <span className="block text-[8px] font-bold tracking-[0.16em] text-muted sm:text-[9px] sm:tracking-[0.2em]">
                                     YOUR NEXT ADVENTURE
                                 </span>
-
-                                <p className="mt-2 font-heading text-xl italic text-primary sm:mt-3 sm:text-2xl md:text-3xl">
+                                <p className="mt-2 font-heading text-2xl italic text-primary sm:mt-3 sm:text-3xl md:text-4xl">
                                     Starts somewhere.
                                 </p>
-
                             </div>
-
-                            <span className="hidden text-[9px] font-bold tracking-[0.2em] text-muted sm:block">
+                            <span className="text-[8px] font-bold tracking-[0.16em] text-muted sm:text-[9px] sm:tracking-[0.2em]">
                                 NO LIMITS · JUST POSSIBILITIES
                             </span>
-
                         </div>
-
                     </div>
 
-                </div>
+                    {/* Bottom Information Bar */}
 
-                {/* Bottom Information Bar */}
-
-                <div className="relative z-10 pb-5 sm:pb-6">
-
-                    <div className={`${heroContainerClasses} flex items-center justify-between border-t border-primary/20 pt-4 sm:pt-5`}>
-
-                        <div className="flex items-center gap-2 text-[8px] font-bold tracking-[0.12em] text-muted sm:gap-3 sm:text-[10px] sm:tracking-[0.2em]">
-
-                            <span className="text-primary">24°51' N</span>
-
-                            <span className="h-3 w-px bg-primary/30" />
-
-                            <span>67°00' E</span>
-
+                    <div className="relative z-10 pb-5 sm:pb-6">
+                        <div className={`${heroContainerClasses} flex items-center justify-between border-t border-primary/20 pt-4 sm:pt-5`}>
+                            <div className="flex items-center gap-2 text-[8px] font-bold tracking-[0.12em] text-muted sm:gap-3 sm:text-[10px] sm:tracking-[0.2em]">
+                                <span className="text-primary">24°51' N</span>
+                                <span className="h-3 w-px bg-primary/30" />
+                                <span>67°00' E</span>
+                            </div>
+                            <a
+                                href="#explore"
+                                className="group flex items-center gap-2 text-[8px] font-bold tracking-[0.12em] text-muted transition-colors duration-300 hover:text-primary sm:gap-3 sm:text-[10px] sm:tracking-[0.2em]"
+                            >
+                                SCROLL TO EXPLORE
+                                <span className="transition-transform duration-300 group-hover:translate-y-1">
+                                    ↓
+                                </span>
+                            </a>
                         </div>
-
-                        <a
-                            href="#explore"
-                            className="group flex items-center gap-2 text-[8px] font-bold tracking-[0.12em] text-muted transition-colors duration-300 hover:text-primary sm:gap-3 sm:text-[10px] sm:tracking-[0.2em]"
-                        >
-                            SCROLL TO EXPLORE
-
-                            <span className="transition-transform duration-300 group-hover:translate-y-1">
-                                ↓
-                            </span>
-
-                        </a>
-
                     </div>
-
-                </div>
 
             </section>
 
