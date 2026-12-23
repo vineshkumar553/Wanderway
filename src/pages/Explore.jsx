@@ -92,7 +92,7 @@ function Explore() {
                         01
                     </span>
 
-                    <div className="page-container relative z-10 flex w-full flex-1 flex-col justify-between pb-7 pt-[118px] [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px] sm:pb-9 sm:pt-[130px]">
+                    <div className="page-container relative z-10 flex w-full flex-1 flex-col justify-between pb-7 pt-[118px] [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px] sm:pb-9 sm:pt-[130px] max-[600px]:pt-[108px]">
                         <div className="explore-reveal flex items-start justify-between gap-6">
                             <p className="flex items-center gap-3 font-body text-[9px] font-extrabold tracking-[0.22em] text-primary sm:gap-4 sm:text-[10px]">
                                 <span className="h-[7px] w-[7px] rounded-full bg-accent" />
@@ -103,19 +103,19 @@ function Explore() {
                             </span>
                         </div>
 
-                        <div className="relative mt-auto grid grid-cols-12 items-end gap-y-9 pb-14 pt-20 sm:pb-20 sm:pt-24 lg:gap-x-8 lg:pb-24">
-                            <h1 className="explore-reveal explore-reveal-delay-1 col-span-12 font-heading font-normal leading-[0.8] tracking-[-0.065em] text-primary lg:col-span-9">
-                                <span className="block text-[clamp(4rem,14.7vw,12.5rem)]">
+                        <div className="relative mt-auto grid grid-cols-12 items-end gap-y-9 pb-14 pt-20 sm:pb-20 sm:pt-24 lg:gap-x-8 lg:pb-24 max-[600px]:gap-y-8 max-[600px]:pb-10 max-[600px]:pt-16">
+                            <h1 className="explore-reveal explore-reveal-delay-1 col-span-12 font-heading font-normal leading-[0.9] tracking-[-0.055em] text-primary lg:col-span-9 max-[600px]:tracking-[-0.045em]">
+                                <span className="block text-[clamp(3.65rem,17vw,12.5rem)] max-[360px]:text-[clamp(3.35rem,16.5vw,4.2rem)]">
                                     Beyond
                                 </span>
-                                <span className="mt-4 block pl-[7vw] font-heading text-[clamp(2.5rem,9.3vw,7.8rem)] italic leading-[0.92] tracking-[-0.055em] sm:mt-5 sm:pl-[10vw] lg:pl-[8vw]">
+                                <span className="mt-5 block pl-[6vw] font-heading text-[clamp(2.35rem,10vw,7.8rem)] italic leading-[1.02] tracking-[-0.045em] sm:mt-5 sm:pl-[10vw] lg:pl-[8vw] max-[600px]:mt-4 max-[600px]:pl-[5vw]">
                                     the Ordinary.
                                 </span>
                             </h1>
 
-                            <div className="explore-reveal explore-reveal-delay-2 col-span-10 col-start-3 max-w-[310px] sm:col-span-7 sm:col-start-6 lg:col-span-3 lg:col-start-10 lg:mb-1">
-                                <span className="mb-4 block h-px w-10 bg-accent/70" />
-                                <p className="font-body text-xs leading-6 text-text/75 sm:text-[13px] sm:leading-7">
+                            <div className="explore-reveal explore-reveal-delay-2 col-span-10 col-start-3 max-w-[310px] sm:col-span-7 sm:col-start-6 lg:col-span-3 lg:col-start-10 lg:mb-1 max-[600px]:col-span-10 max-[600px]:col-start-3">
+                                <span className="mb-5 block h-px w-10 bg-accent/70 sm:mb-4" />
+                                <p className="font-body text-xs leading-7 text-text/75 sm:text-[13px] sm:leading-7">
                                     A world of remarkable destinations, unforgettable experiences, and unexpected discoveries.
                                 </p>
                             </div>
@@ -123,12 +123,12 @@ function Explore() {
                         </div>
 
                         <div className="explore-reveal explore-reveal-delay-3 flex items-center justify-between border-t border-primary/20 pt-5 sm:pt-6">
-                            <span className="font-body text-[8px] font-semibold tracking-[0.16em] text-muted sm:text-[9px] sm:tracking-[0.2em]">
+                            <span className="whitespace-nowrap font-body text-[8px] font-semibold tracking-[0.16em] text-muted sm:text-[9px] sm:tracking-[0.2em]">
                                 THERE IS MORE OUT THERE
                             </span>
                             <a
                                 href="#destination-search"
-                                className="group inline-flex items-center gap-3 font-body text-[8px] font-extrabold tracking-[0.17em] text-primary transition-colors duration-300 hover:text-accent-dark sm:text-[9px] sm:tracking-[0.2em]"
+                                className="group inline-flex shrink-0 items-center gap-3 whitespace-nowrap font-body text-[8px] font-extrabold tracking-[0.17em] text-primary transition-colors duration-300 hover:text-accent-dark sm:text-[9px] sm:tracking-[0.2em]"
                             >
                                 SCROLL TO DISCOVER
                                 <span className="text-sm transition-transform duration-300 group-hover:translate-y-1">

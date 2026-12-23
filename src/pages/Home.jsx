@@ -73,9 +73,9 @@ function Home() {
 
                     {/* Main Hero Content */}
 
-                    <div className={`${heroContainerClasses} relative z-10 my-auto py-16 md:py-20`}>
+                    <div className={`${heroContainerClasses} relative z-10 my-auto py-14 md:py-20 max-[600px]:py-12`}>
 
-                        <div className="beyond-reveal mb-7 flex flex-col items-start gap-2 sm:mb-8 sm:flex-row sm:items-center sm:gap-5">
+                        <div className="beyond-reveal mb-8 flex flex-col items-start gap-3 sm:mb-8 sm:flex-row sm:items-center sm:gap-5 max-[600px]:mb-9">
 
                             <span className="text-[8px] font-extrabold tracking-[0.2em] text-primary sm:text-[9px] sm:tracking-[0.25em]">
                                 THE WORLD DOESN'T END
@@ -91,7 +91,7 @@ function Home() {
 
                         <div className="relative">
 
-                            <h1 className="beyond-reveal beyond-delay-1 select-none whitespace-nowrap font-heading text-[clamp(4.5rem,18vw,17rem)] font-normal leading-[0.8] tracking-[-0.075em] text-primary sm:text-[clamp(6rem,18vw,17rem)] md:leading-[0.72]">
+                            <h1 className="beyond-reveal beyond-delay-1 select-none whitespace-nowrap font-heading text-[clamp(3.5rem,18vw,17rem)] font-normal leading-[0.9] tracking-[-0.055em] text-primary sm:text-[clamp(6rem,18vw,17rem)] md:leading-[0.72] max-[600px]:tracking-[-0.045em]">
                                 BEYOND
                             </h1>
 
@@ -103,7 +103,7 @@ function Home() {
 
                         {/* Supporting Content */}
 
-                        <div className="beyond-reveal beyond-delay-2 mt-10 flex flex-col justify-between gap-10 sm:mt-12 md:mt-16 md:flex-row md:items-end">
+                        <div className="beyond-reveal beyond-delay-2 mt-12 flex flex-col justify-between gap-11 sm:mt-12 md:mt-16 md:flex-row md:items-end max-[600px]:mt-14 max-[600px]:gap-12">
 
                             <div className="max-w-sm">
 
@@ -655,61 +655,54 @@ function Home() {
 
             {/* Final CTA */}
 
-            <section className="relative overflow-hidden bg-[#F1EEE7] py-24 md:py-36">
-
-                <div className="page-container relative">
-
-                    <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none select-none">
-                        <span className="font-heading text-[220px] md:text-[340px] leading-none text-primary/[0.035]">
-                            02
-                        </span>
-                    </div>
-
-                    <div className="relative flex flex-col items-center text-center">
-
-                        <p className="mb-8 text-[10px] md:text-xs font-bold tracking-[0.3em] text-primary uppercase">
-                            THE WORLD IS YOURS
-                        </p>
-
-                        <h2 className="max-w-4xl font-heading text-5xl leading-[1.05] font-normal text-text sm:text-6xl md:text-7xl lg:text-[88px]">
-                            Where will you go
-                            <span className="block italic text-primary">
-                                next?
-                            </span>
-                        </h2>
-
-                        <p className="mt-8 max-w-lg text-sm leading-7 text-muted md:text-base md:leading-8">
-                            The world is full of extraordinary places. Find your next destination and make memories that last a lifetime.
-                        </p>
-
-                        <a
-                            href="#explore"
-                            className="group mt-10 inline-flex items-center gap-5 rounded-full bg-primary px-8 py-4 text-sm font-bold text-white transition-all duration-300 hover:bg-text hover:-translate-y-1"
-                        >
-                            <span>Explore Destinations</span>
-
-                            <span className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
-                                ↗
-                            </span>
-
-                        </a>
-
-                    </div>
-
-                    <div className="relative mt-24 flex flex-col items-center justify-between gap-4 border-t border-primary/20 pt-6 sm:flex-row">
-
-                        <span className="text-[9px] font-bold tracking-[0.25em] text-primary/70">
-                            DISCOVER MORE
-                        </span>
-
-                        <span className="text-[9px] font-bold tracking-[0.2em] text-primary/70">
-                            WANDERWAY · EXPLORE BEYOND
-                        </span>
-
-                    </div>
-
+            <section className="relative isolate overflow-hidden bg-[#F1EEE7] py-20 text-text sm:py-24 md:py-32">
+                <div aria-hidden="true" className="pointer-events-none absolute -right-10 top-1/2 -translate-y-1/2 select-none font-heading text-[220px] leading-none tracking-[-0.08em] text-primary/[0.055] sm:right-6 sm:text-[300px] md:right-[8%] md:text-[360px]">
+                    02
                 </div>
 
+                <div className="page-container relative">
+                    <div className="grid gap-10 border-b border-primary/20 pb-12 sm:gap-12 sm:pb-16 md:grid-cols-[minmax(0,1.3fr)_minmax(280px,0.7fr)] md:items-end md:gap-16 md:pb-20">
+                        <div>
+                            <p className="mb-6 flex items-center gap-3 font-body text-[9px] font-extrabold tracking-[0.24em] text-primary sm:mb-8 sm:text-[10px]">
+                                <span className="h-px w-8 bg-primary/45" />
+                                THE WORLD IS YOURS
+                            </p>
+
+                            <h2 className="max-w-4xl font-heading text-[clamp(3.4rem,11vw,7.5rem)] font-normal leading-[0.92] tracking-[-0.045em] text-text sm:text-7xl md:text-8xl lg:text-[104px]">
+                                <span className="block sm:inline">Where will</span>{" "}
+                                <span className="block sm:inline">you go</span>
+                                <span className="mt-1 block italic text-primary sm:mt-2">
+                                    next?
+                                </span>
+                            </h2>
+                        </div>
+
+                        <div className="max-w-md md:justify-self-end">
+                            <p className="font-body text-sm leading-7 text-text/75 sm:text-base sm:leading-8">
+                                The world is full of extraordinary places. Find your next destination and make memories that last a lifetime.
+                            </p>
+
+                            <a
+                                href="#explore"
+                                className="group mt-8 inline-flex min-h-12 items-center justify-between gap-8 border-b border-primary/45 pb-3 font-body text-[10px] font-extrabold tracking-[0.16em] text-primary transition-colors duration-300 hover:border-primary hover:text-accent-dark sm:mt-10 sm:text-[11px] motion-reduce:transition-none"
+                            >
+                                <span>EXPLORE DESTINATIONS</span>
+                                <span className="text-lg transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 motion-reduce:transition-none">
+                                    ↗
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div className="flex flex-col items-start justify-between gap-3 pt-5 sm:flex-row sm:items-center sm:pt-6">
+                        <span className="font-body text-[8px] font-bold tracking-[0.2em] text-primary/70 sm:text-[9px] sm:tracking-[0.25em]">
+                            DISCOVER MORE
+                        </span>
+                        <span className="font-body text-[8px] font-bold tracking-[0.16em] text-primary/70 sm:text-[9px] sm:tracking-[0.2em]">
+                            WANDERWAY · EXPLORE BEYOND
+                        </span>
+                    </div>
+                </div>
             </section>
 
         </main >
