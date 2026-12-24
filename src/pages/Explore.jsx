@@ -1,7 +1,7 @@
 import Navbar from "../components/Navbar"
 import Footer from "../components/Sitefooter"
 import destinations from "../data/destinations"
-import DestinationCard from "../components/Destinationcard"
+import DestinationCard from "../components/DestinationCard"
 import { useState } from "react"
 
 function Explore() {
