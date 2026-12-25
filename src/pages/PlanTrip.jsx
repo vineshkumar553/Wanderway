@@ -334,9 +334,522 @@ function PlanTrip() {
 
                     }
 
+                    .trip-destination {
+                        padding-block: 104px 88px;
+                        background: #203b4b;
+                        color: #f1eee7;
+                    }
+
+                    .trip-details {
+                        padding-block: 102px 90px;
+                        background: #f1eee7;
+                        color: #202c35;
+                    }
+
+                    .trip-shell {
+                        width: min(calc(100% - 120px), 1200px);
+                        margin-inline: auto;
+                    }
+
+                    .trip-section-heading {
+                        display: flex;
+                        align-items: flex-end;
+                        justify-content: space-between;
+                        gap: clamp(36px, 6vw, 88px);
+                        margin-bottom: 48px;
+                    }
+
+                    .trip-step-label {
+                        margin-bottom: 19px;
+                        color: #abc0c8;
+                        font: 800 9px/1.3 'Manrope', sans-serif;
+                        letter-spacing: 2px;
+                    }
+
+                    .trip-details .trip-step-label {
+                        color: #315c75;
+                    }
+
+                    .trip-section-title {
+                        max-width: 760px;
+                        font: 400 clamp(52px, 6.1vw, 82px)/0.94 'Instrument Serif', serif;
+                        letter-spacing: -0.045em;
+                    }
+
+                    .trip-section-description {
+                        max-width: 355px;
+                        padding-bottom: 5px;
+                        color: rgba(241, 238, 231, 0.72);
+                        font: 500 13px/1.9 'Manrope', sans-serif;
+                    }
+
+                    .trip-details .trip-section-description {
+                        color: #687780;
+                    }
+
+                    .destination-layout {
+                        display: grid;
+                        grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
+                        align-items: stretch;
+                        gap: clamp(36px, 6vw, 82px);
+                    }
+
+                    .destination-search-label {
+                        display: block;
+                        margin-bottom: 12px;
+                        color: rgba(241, 238, 231, 0.64);
+                        font: 800 8px/1.4 'Manrope', sans-serif;
+                        letter-spacing: 1.8px;
+                    }
+
+                    .destination-search {
+                        display: flex;
+                        min-height: 64px;
+                        align-items: center;
+                        gap: 14px;
+                        padding-inline: 19px;
+                        border: 1px solid rgba(241, 238, 231, 0.28);
+                        background: rgba(241, 238, 231, 0.055);
+                        transition: border-color 180ms ease, background 180ms ease;
+                    }
+
+                    .destination-search:focus-within {
+                        border-color: rgba(241, 238, 231, 0.65);
+                        background: rgba(241, 238, 231, 0.08);
+                    }
+
+                    .destination-search svg {
+                        width: 19px;
+                        height: 19px;
+                        flex: 0 0 auto;
+                        color: #d7e0df;
+                    }
+
+                    .destination-search input {
+                        width: 100%;
+                        min-width: 0;
+                        border: 0;
+                        outline: 0;
+                        background: transparent;
+                        color: #f1eee7;
+                        font: 500 13px/1.5 'Manrope', sans-serif;
+                    }
+
+                    .destination-search input::placeholder {
+                        color: rgba(241, 238, 231, 0.58);
+                    }
+
+                    .destination-results-label {
+                        display: block;
+                        padding: 19px 0 8px;
+                        color: rgba(241, 238, 231, 0.52);
+                        font: 800 8px/1.4 'Manrope', sans-serif;
+                        letter-spacing: 1.6px;
+                    }
+
+                    .destination-results {
+                        border-top: 1px solid rgba(241, 238, 231, 0.2);
+                    }
+
+                    .destination-option {
+                        display: flex;
+                        width: 100%;
+                        min-height: 55px;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 16px;
+                        padding: 8px 13px;
+                        border: 0;
+                        border-bottom: 1px solid rgba(241, 238, 231, 0.16);
+                        background: transparent;
+                        color: #f1eee7;
+                        text-align: left;
+                        transition: background 180ms ease, border-color 180ms ease;
+                    }
+
+                    .destination-option:hover,
+                    .destination-option[aria-pressed="true"] {
+                        background: rgba(241, 238, 231, 0.07);
+                    }
+
+                    .destination-option-copy {
+                        display: flex;
+                        min-width: 0;
+                        align-items: baseline;
+                        justify-content: space-between;
+                        gap: 12px;
+                    }
+
+                    .destination-option-name {
+                        font: 500 13px/1.5 'Manrope', sans-serif;
+                    }
+
+                    .destination-option-country {
+                        color: rgba(241, 238, 231, 0.58);
+                        font: 500 10px/1.5 'Manrope', sans-serif;
+                    }
+
+                    .destination-option-check {
+                        display: grid;
+                        width: 22px;
+                        height: 22px;
+                        flex: 0 0 auto;
+                        place-items: center;
+                        border: 1px solid rgba(241, 238, 231, 0.38);
+                        border-radius: 50%;
+                        color: #203b4b;
+                        font: 700 12px/1 'Manrope', sans-serif;
+                    }
+
+                    .destination-option[aria-pressed="true"] .destination-option-check {
+                        border-color: #f1eee7;
+                        background: #f1eee7;
+                    }
+
+                    .destination-preview {
+                        display: flex;
+                        min-height: 100%;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        padding: 30px 32px 26px;
+                        border: 1px solid rgba(241, 238, 231, 0.25);
+                        background: rgba(241, 238, 231, 0.045);
+                    }
+
+                    .destination-preview-top {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 16px;
+                        color: rgba(241, 238, 231, 0.62);
+                        font: 800 8px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 1.7px;
+                    }
+
+                    .destination-preview-status {
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 7px;
+                        color: #d9e3df;
+                        font-size: 7px;
+                    }
+
+                    .destination-preview-status::before {
+                        width: 5px;
+                        height: 5px;
+                        border-radius: 50%;
+                        background: #c4d6ca;
+                        content: "";
+                    }
+
+                    .destination-preview-place {
+                        margin-top: 48px;
+                        font: 400 clamp(54px, 6vw, 76px)/0.9 'Instrument Serif', serif;
+                        letter-spacing: -0.045em;
+                    }
+
+                    .destination-preview-country {
+                        margin-top: 12px;
+                        color: rgba(241, 238, 231, 0.7);
+                        font: 700 9px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 1.9px;
+                        text-transform: uppercase;
+                    }
+
+                    .destination-preview-bottom {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 16px;
+                        margin-top: 52px;
+                        padding-top: 16px;
+                        border-top: 1px solid rgba(241, 238, 231, 0.23);
+                    }
+
+                    .destination-preview-note {
+                        color: rgba(241, 238, 231, 0.62);
+                        font: 700 8px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 1.15px;
+                    }
+
+                    .destination-change {
+                        flex: 0 0 auto;
+                        border: 0;
+                        background: transparent;
+                        color: #f1eee7;
+                        font: 700 9px/1.5 'Manrope', sans-serif;
+                        text-decoration: underline;
+                        text-decoration-color: rgba(241, 238, 231, 0.45);
+                        text-underline-offset: 4px;
+                        cursor: pointer;
+                    }
+
+                    .planner-actions {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 20px;
+                        margin-top: 36px;
+                        padding-top: 22px;
+                        border-top: 1px solid rgba(241, 238, 231, 0.22);
+                    }
+
+                    .planner-button {
+                        display: inline-flex;
+                        min-height: 50px;
+                        align-items: center;
+                        justify-content: center;
+                        gap: 22px;
+                        padding: 0 21px;
+                        border: 1px solid transparent;
+                        border-radius: 999px;
+                        font: 800 9px/1 'Manrope', sans-serif;
+                        letter-spacing: 1.25px;
+                        transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease;
+                    }
+
+                    .planner-button:hover {
+                        transform: translateY(-1px);
+                    }
+
+                    .planner-button-light {
+                        background: #f1eee7;
+                        color: #203b4b;
+                    }
+
+                    .planner-button-light:hover {
+                        background: #ffffff;
+                    }
+
+                    .planner-button-dark {
+                        background: #315c75;
+                        color: #f1eee7;
+                    }
+
+                    .planner-button-dark:hover {
+                        background: #26495e;
+                    }
+
+                    .trip-details .planner-actions {
+                        margin-top: 18px;
+                        border-color: rgba(49, 92, 117, 0.22);
+                    }
+
+                    .planner-button-back {
+                        border-color: rgba(49, 92, 117, 0.34);
+                        background: transparent;
+                        color: #315c75;
+                    }
+
+                    .planner-button-back:hover {
+                        background: rgba(49, 92, 117, 0.06);
+                    }
+
+                    .trip-preference-grid {
+                        display: grid;
+                        grid-template-columns: repeat(2, minmax(0, 1fr));
+                        column-gap: clamp(34px, 6vw, 82px);
+                    }
+
+                    .trip-preference-group {
+                        padding: 24px 0 28px;
+                        border-top: 1px solid rgba(49, 92, 117, 0.24);
+                    }
+
+                    .trip-preference-title {
+                        color: #315c75;
+                        font: 800 9px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 1.8px;
+                    }
+
+                    .trip-preference-question {
+                        margin-top: 8px;
+                        color: #202c35;
+                        font: 600 13px/1.7 'Manrope', sans-serif;
+                    }
+
+                    .trip-option-list {
+                        display: grid;
+                        grid-template-columns: repeat(2, minmax(0, 1fr));
+                        gap: 9px;
+                        margin-top: 17px;
+                    }
+
+                    .trip-option-list-budget {
+                        grid-template-columns: repeat(3, minmax(0, 1fr));
+                    }
+
+                    .trip-option {
+                        display: flex;
+                        min-height: 45px;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 8px 10px;
+                        border: 1px solid #d7dcd8;
+                        background: rgba(255, 255, 255, 0.34);
+                        color: #3e4d54;
+                        font: 600 10px/1.35 'Manrope', sans-serif;
+                        text-align: center;
+                        transition: border-color 180ms ease, background 180ms ease, color 180ms ease;
+                    }
+
+                    .trip-option:hover {
+                        border-color: rgba(49, 92, 117, 0.58);
+                        background: rgba(255, 255, 255, 0.72);
+                    }
+
+                    .trip-option.is-selected,
+                    .trip-option[aria-pressed="true"] {
+                        border-color: #315c75;
+                        background: #315c75;
+                        color: #f1eee7;
+                    }
+
+                    .trip-option:focus-visible,
+                    .destination-option:focus-visible,
+                    .destination-change:focus-visible,
+                    .planner-button:focus-visible {
+                        outline: 2px solid #9bbbc9;
+                        outline-offset: 3px;
+                    }
+
+                    @media (max-width: 900px) {
+                        .trip-shell {
+                            width: calc(100% - 70px);
+                        }
+
+                        .trip-section-heading {
+                            gap: 32px;
+                        }
+
+                        .trip-section-title {
+                            font-size: clamp(50px, 6.8vw, 68px);
+                        }
+
+                        .destination-layout {
+                            grid-template-columns: minmax(0, 1fr) minmax(270px, 0.9fr);
+                            gap: 32px;
+                        }
+
+                        .destination-preview {
+                            padding-inline: 24px;
+                        }
+
+                        .destination-preview-place {
+                            font-size: clamp(52px, 7vw, 64px);
+                        }
+                    }
+
+                    @media (max-width: 650px) {
+                        .trip-destination,
+                        .trip-details {
+                            padding-block: 72px 64px;
+                        }
+
+                        .trip-shell {
+                            width: calc(100% - 42px);
+                        }
+
+                        .trip-section-heading {
+                            flex-direction: column;
+                            align-items: flex-start;
+                            gap: 17px;
+                            margin-bottom: 32px;
+                        }
+
+                        .trip-step-label {
+                            margin-bottom: 15px;
+                            font-size: 8px;
+                        }
+
+                        .trip-section-title {
+                            font-size: clamp(50px, 12.5vw, 66px);
+                            line-height: 0.96;
+                        }
+
+                        .trip-section-description {
+                            max-width: 440px;
+                            font-size: 12px;
+                        }
+
+                        .destination-layout {
+                            grid-template-columns: minmax(0, 1fr);
+                            gap: 22px;
+                        }
+
+                        .destination-search {
+                            min-height: 58px;
+                            padding-inline: 15px;
+                        }
+
+                        .destination-option {
+                            min-height: 53px;
+                            padding-inline: 10px;
+                        }
+
+                        .destination-option-copy {
+                            gap: 8px;
+                        }
+
+                        .destination-option-name {
+                            font-size: 12px;
+                        }
+
+                        .destination-option-country {
+                            font-size: 9px;
+                        }
+
+                        .destination-preview {
+                            min-height: 250px;
+                            padding: 24px 23px 21px;
+                        }
+
+                        .destination-preview-place {
+                            margin-top: 36px;
+                            font-size: clamp(56px, 15vw, 70px);
+                        }
+
+                        .destination-preview-bottom {
+                            margin-top: 36px;
+                        }
+
+                        .planner-actions {
+                            margin-top: 27px;
+                            padding-top: 18px;
+                        }
+
+                        .planner-button {
+                            min-height: 48px;
+                            gap: 14px;
+                            padding-inline: 17px;
+                            font-size: 8px;
+                        }
+
+                        .trip-preference-grid {
+                            grid-template-columns: minmax(0, 1fr);
+                        }
+
+                        .trip-preference-group {
+                            padding-block: 21px 24px;
+                        }
+
+                        .trip-option-list {
+                            gap: 8px;
+                            margin-top: 14px;
+                        }
+
+                        .trip-option-list-budget {
+                            grid-template-columns: repeat(2, minmax(0, 1fr));
+                        }
+                    }
+
                     @media (prefers-reduced-motion: reduce) {
                         .plan-cta,
-                        .plan-cta-arrow {
+                        .plan-cta-arrow,
+                        .destination-search,
+                        .planner-button,
+                        .trip-option,
+                        .destination-option {
                             transition: none;
                         }
                     }
@@ -386,6 +899,160 @@ function PlanTrip() {
                                 <span>A JOURNEY OF YOUR OWN</span>
                             </div>
                         </aside>
+                    </div>
+                </section>
+
+                <section className="trip-destination" aria-labelledby="destination-heading">
+                    <div className="trip-shell">
+                        <div className="trip-section-heading">
+                            <div>
+                                <p className="trip-step-label">STEP 01 — DESTINATION</p>
+                                <h2 className="trip-section-title" id="destination-heading">
+                                    Where Would You Like to Go?
+                                </h2>
+                            </div>
+                            <p className="trip-section-description">
+                                Every unforgettable journey begins with a destination. Find the place that speaks to your sense of adventure.
+                            </p>
+                        </div>
+
+                        <div className="destination-layout">
+                            <div>
+                                <label className="destination-search-label" htmlFor="destination-search">
+                                    SEARCH THE WORLD
+                                </label>
+                                <div className="destination-search">
+                                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                        <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" strokeWidth="1.5" />
+                                        <path d="m16 16 4.2 4.2" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+                                    </svg>
+                                    <input id="destination-search" type="search" placeholder="Search destinations..." />
+                                </div>
+                                <span className="destination-results-label">A FEW PLACES TO BEGIN</span>
+                                <div className="destination-results" aria-label="Sample destination results">
+                                    <button className="destination-option" type="button" aria-pressed="true">
+                                        <span className="destination-option-copy">
+                                            <span className="destination-option-name">Kyoto</span>
+                                            <span className="destination-option-country">Japan</span>
+                                        </span>
+                                        <span className="destination-option-check" aria-hidden="true">✓</span>
+                                    </button>
+                                    <button className="destination-option" type="button" aria-pressed="false">
+                                        <span className="destination-option-copy">
+                                            <span className="destination-option-name">Istanbul</span>
+                                            <span className="destination-option-country">Turkey</span>
+                                        </span>
+                                        <span className="destination-option-check" aria-hidden="true" />
+                                    </button>
+                                    <button className="destination-option" type="button" aria-pressed="false">
+                                        <span className="destination-option-copy">
+                                            <span className="destination-option-name">Swiss Alps</span>
+                                            <span className="destination-option-country">Switzerland</span>
+                                        </span>
+                                        <span className="destination-option-check" aria-hidden="true" />
+                                    </button>
+                                    <button className="destination-option" type="button" aria-pressed="false">
+                                        <span className="destination-option-copy">
+                                            <span className="destination-option-name">Bali</span>
+                                            <span className="destination-option-country">Indonesia</span>
+                                        </span>
+                                        <span className="destination-option-check" aria-hidden="true" />
+                                    </button>
+                                </div>
+                            </div>
+
+                            <aside className="destination-preview" aria-label="Selected destination preview">
+                                <div className="destination-preview-top">
+                                    <span>YOUR SELECTION</span>
+                                    <span className="destination-preview-status">SELECTED</span>
+                                </div>
+                                <div>
+                                    <h3 className="destination-preview-place">Kyoto</h3>
+                                    <p className="destination-preview-country">Japan</p>
+                                </div>
+                                <div className="destination-preview-bottom">
+                                    <span className="destination-preview-note">A PLACE TO BEGIN</span>
+                                    <button className="destination-change" type="button">Change destination</button>
+                                </div>
+                            </aside>
+                        </div>
+
+                        <div className="planner-actions">
+                            <span />
+                            <button className="planner-button planner-button-light" type="button">
+                                CONTINUE <span aria-hidden="true">→</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <section className="trip-details" aria-labelledby="trip-details-heading">
+                    <div className="trip-shell">
+                        <div className="trip-section-heading">
+                            <div>
+                                <p className="trip-step-label">STEP 02 — YOUR TRAVEL STYLE</p>
+                                <h2 className="trip-section-title" id="trip-details-heading">
+                                    Let&apos;s Shape Your Journey.
+                                </h2>
+                            </div>
+                            <p className="trip-section-description">
+                                A few thoughtful choices will help us understand what kind of experience you&apos;re looking for.
+                            </p>
+                        </div>
+
+                        <div className="trip-preference-grid">
+                            <section className="trip-preference-group" aria-labelledby="duration-heading">
+                                <h3 className="trip-preference-title" id="duration-heading">TRIP DURATION</h3>
+                                <p className="trip-preference-question">How long are you planning to travel?</p>
+                                <div className="trip-option-list">
+                                    <button className="trip-option" type="button">3–5 Days</button>
+                                    <button className="trip-option" type="button">1 Week</button>
+                                    <button className="trip-option" type="button">2 Weeks</button>
+                                    <button className="trip-option" type="button">3+ Weeks</button>
+                                </div>
+                            </section>
+
+                            <section className="trip-preference-group" aria-labelledby="companions-heading">
+                                <h3 className="trip-preference-title" id="companions-heading">TRAVEL COMPANIONS</h3>
+                                <p className="trip-preference-question">Who&apos;s travelling with you?</p>
+                                <div className="trip-option-list">
+                                    <button className="trip-option" type="button">Solo</button>
+                                    <button className="trip-option" type="button">Couple</button>
+                                    <button className="trip-option" type="button">Friends</button>
+                                    <button className="trip-option" type="button">Family</button>
+                                </div>
+                            </section>
+
+                            <section className="trip-preference-group" aria-labelledby="season-heading">
+                                <h3 className="trip-preference-title" id="season-heading">PREFERRED SEASON</h3>
+                                <p className="trip-preference-question">When are you planning to travel?</p>
+                                <div className="trip-option-list">
+                                    <button className="trip-option" type="button">Spring</button>
+                                    <button className="trip-option" type="button">Summer</button>
+                                    <button className="trip-option" type="button">Autumn</button>
+                                    <button className="trip-option" type="button">Winter</button>
+                                </div>
+                            </section>
+
+                            <section className="trip-preference-group" aria-labelledby="budget-heading">
+                                <h3 className="trip-preference-title" id="budget-heading">BUDGET PREFERENCE</h3>
+                                <p className="trip-preference-question">What&apos;s your travel budget preference?</p>
+                                <div className="trip-option-list trip-option-list-budget">
+                                    <button className="trip-option" type="button">Budget-Friendly</button>
+                                    <button className="trip-option" type="button">Moderate</button>
+                                    <button className="trip-option" type="button">Premium</button>
+                                </div>
+                            </section>
+                        </div>
+
+                        <div className="planner-actions">
+                            <button className="planner-button planner-button-back" type="button">
+                                <span aria-hidden="true">←</span> BACK
+                            </button>
+                            <button className="planner-button planner-button-dark" type="button">
+                                CONTINUE <span aria-hidden="true">→</span>
+                            </button>
+                        </div>
                     </div>
                 </section>
             </main>
