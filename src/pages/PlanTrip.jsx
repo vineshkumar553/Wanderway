@@ -843,6 +843,273 @@ function PlanTrip() {
                         }
                     }
 
+                    .travel-preferences {
+                        padding-block: 100px 84px;
+                        background: #192f3a;
+                        color: #f1eee7;
+                    }
+
+                    .travel-preferences-intro {
+                        display: grid;
+                        grid-template-columns: 78px minmax(0, 1.2fr) minmax(210px, 0.8fr);
+                        align-items: end;
+                        gap: 26px;
+                        margin-bottom: 48px;
+                    }
+
+                    .travel-preferences-index {
+                        padding-bottom: 5px;
+                        color: rgba(155, 187, 201, 0.42);
+                        font: italic 400 clamp(70px, 8vw, 104px)/0.8 'Instrument Serif', serif;
+                        letter-spacing: -0.07em;
+                    }
+
+                    .travel-preferences-eyebrow {
+                        margin-bottom: 17px;
+                        color: #abc0c8;
+                        font: 800 9px/1.4 'Manrope', sans-serif;
+                        letter-spacing: 2px;
+                    }
+
+                    .travel-preferences-heading {
+                        max-width: 700px;
+                        font: 400 clamp(54px, 6vw, 80px)/0.94 'Instrument Serif', serif;
+                        letter-spacing: -0.045em;
+                    }
+
+                    .travel-preferences-description {
+                        max-width: 355px;
+                        margin-bottom: 4px;
+                        padding-left: 23px;
+                        border-left: 1px solid rgba(241, 238, 231, 0.24);
+                        color: rgba(241, 238, 231, 0.68);
+                        font: 500 12px/1.95 'Manrope', sans-serif;
+                    }
+
+                    .travel-style-grid {
+                        display: grid;
+                        grid-template-columns: repeat(2, minmax(0, 1fr));
+                        gap: 14px;
+                    }
+
+                    .travel-style-card {
+                        display: flex;
+                        min-height: 204px;
+                        flex-direction: column;
+                        align-items: stretch;
+                        padding: 24px 26px 22px;
+                        border: 1px solid rgba(241, 238, 231, 0.19);
+                        background: rgba(241, 238, 231, 0.035);
+                        color: #f1eee7;
+                        text-align: left;
+                        transition: transform 180ms ease, border-color 180ms ease, background 180ms ease, color 180ms ease;
+                    }
+
+                    .travel-style-card:hover {
+                        transform: translateY(-2px);
+                        border-color: rgba(241, 238, 231, 0.44);
+                        background: rgba(241, 238, 231, 0.075);
+                    }
+
+                    .travel-style-card-top {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                    }
+
+                    .travel-style-number {
+                        color: rgba(241, 238, 231, 0.55);
+                        font: 700 9px/1.4 'Manrope', sans-serif;
+                        letter-spacing: 1.6px;
+                    }
+
+                    .travel-style-indicator {
+                        display: grid;
+                        width: 20px;
+                        height: 20px;
+                        place-items: center;
+                        border: 1px solid rgba(241, 238, 231, 0.44);
+                        border-radius: 50%;
+                        transition: border-color 180ms ease, background 180ms ease;
+                    }
+
+                    .travel-style-indicator::after {
+                        width: 6px;
+                        height: 6px;
+                        border-radius: 50%;
+                        background: transparent;
+                        content: "";
+                        transition: background 180ms ease;
+                    }
+
+                    .travel-style-title {
+                        display: block;
+                        margin-top: 29px;
+                        font: 400 35px/1 'Instrument Serif', serif;
+                        letter-spacing: -0.025em;
+                    }
+
+                    .travel-style-description {
+                        display: block;
+                        max-width: 455px;
+                        margin-top: 10px;
+                        color: rgba(241, 238, 231, 0.68);
+                        font: 500 11px/1.75 'Manrope', sans-serif;
+                    }
+
+                    .travel-style-card.is-selected,
+                    .travel-style-card[aria-pressed="true"] {
+                        border-color: #f1eee7;
+                        background: #f1eee7;
+                        color: #203b4b;
+                    }
+
+                    .travel-style-card.is-selected .travel-style-number,
+                    .travel-style-card[aria-pressed="true"] .travel-style-number {
+                        color: #617985;
+                    }
+
+                    .travel-style-card.is-selected .travel-style-description,
+                    .travel-style-card[aria-pressed="true"] .travel-style-description {
+                        color: #586970;
+                    }
+
+                    .travel-style-card.is-selected .travel-style-indicator,
+                    .travel-style-card[aria-pressed="true"] .travel-style-indicator {
+                        border-color: #315c75;
+                    }
+
+                    .travel-style-card.is-selected .travel-style-indicator::after,
+                    .travel-style-card[aria-pressed="true"] .travel-style-indicator::after {
+                        background: #315c75;
+                    }
+
+                    .travel-style-card:focus-visible,
+                    .travel-preferences-button:focus-visible {
+                        outline: 2px solid #9bbbc9;
+                        outline-offset: 3px;
+                    }
+
+                    .travel-preferences-actions {
+                        margin-top: 31px;
+                        border-color: rgba(241, 238, 231, 0.22);
+                    }
+
+                    .travel-preferences-back {
+                        border-color: rgba(241, 238, 231, 0.34);
+                        background: transparent;
+                        color: #f1eee7;
+                    }
+
+                    .travel-preferences-back:hover {
+                        background: rgba(241, 238, 231, 0.07);
+                    }
+
+                    @media (max-width: 900px) {
+                        .travel-preferences {
+                            padding-block: 84px 72px;
+                        }
+
+                        .travel-preferences-intro {
+                            grid-template-columns: 68px minmax(0, 1.15fr) minmax(200px, 0.85fr);
+                            gap: 24px;
+                            margin-bottom: 38px;
+                        }
+
+                        .travel-preferences-index {
+                            font-size: clamp(68px, 9vw, 86px);
+                        }
+
+                        .travel-preferences-heading {
+                            font-size: clamp(48px, 6.4vw, 62px);
+                        }
+
+                        .travel-style-grid {
+                            gap: 11px;
+                        }
+
+                        .travel-style-card {
+                            min-height: 198px;
+                            padding: 22px 21px 20px;
+                        }
+
+                        .travel-style-title {
+                            font-size: 32px;
+                        }
+                    }
+
+                    @media (max-width: 650px) {
+                        .travel-preferences {
+                            padding-block: 72px 62px;
+                        }
+
+                        .travel-preferences-intro {
+                            grid-template-columns: 48px minmax(0, 1fr);
+                            align-items: start;
+                            gap: 13px;
+                            margin-bottom: 31px;
+                        }
+
+                        .travel-preferences-index {
+                            padding-top: 2px;
+                            font-size: 59px;
+                        }
+
+                        .travel-preferences-eyebrow {
+                            margin-bottom: 14px;
+                            font-size: 8px;
+                            letter-spacing: 1.6px;
+                        }
+
+                        .travel-preferences-heading {
+                            font-size: clamp(46px, 11vw, 60px);
+                            line-height: 0.97;
+                        }
+
+                        .travel-preferences-description {
+                            grid-column: 2;
+                            max-width: 440px;
+                            margin: 0;
+                            padding: 0;
+                            border: 0;
+                            font-size: 11px;
+                            line-height: 1.85;
+                        }
+
+                        .travel-style-grid {
+                            grid-template-columns: minmax(0, 1fr);
+                            gap: 10px;
+                        }
+
+                        .travel-style-card {
+                            min-height: 174px;
+                            padding: 20px 19px 18px;
+                        }
+
+                        .travel-style-title {
+                            margin-top: 23px;
+                            font-size: 31px;
+                        }
+
+                        .travel-style-description {
+                            margin-top: 8px;
+                            font-size: 10px;
+                            line-height: 1.7;
+                        }
+
+                        .travel-preferences-actions {
+                            margin-top: 26px;
+                        }
+                    }
+
+                    @media (prefers-reduced-motion: reduce) {
+                        .travel-style-card,
+                        .travel-style-indicator,
+                        .travel-style-indicator::after {
+                            transition: none;
+                        }
+                    }
+
                     @media (prefers-reduced-motion: reduce) {
                         .plan-cta,
                         .plan-cta-arrow,
@@ -1050,6 +1317,75 @@ function PlanTrip() {
                                 <span aria-hidden="true">←</span> BACK
                             </button>
                             <button className="planner-button planner-button-dark" type="button">
+                                CONTINUE <span aria-hidden="true">→</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <section className="travel-preferences" aria-labelledby="travel-preferences-heading">
+                    <div className="trip-shell">
+                        <div className="travel-preferences-intro">
+                            <span className="travel-preferences-index" aria-hidden="true">03</span>
+                            <div>
+                                <p className="travel-preferences-eyebrow">STEP 03 — YOUR TRAVEL STYLE</p>
+                                <h2 className="travel-preferences-heading" id="travel-preferences-heading">
+                                    What Kind of Journey Do You Imagine?
+                                </h2>
+                            </div>
+                            <p className="travel-preferences-description">
+                                Every journey has its own rhythm. Choose the travel style that feels right for you, and let us shape an experience around the way you love to explore.
+                            </p>
+                        </div>
+
+                        <div className="travel-style-grid" role="group" aria-label="Choose one travel style">
+                            <button className="travel-style-card" type="button" aria-pressed="false">
+                                <span className="travel-style-card-top">
+                                    <span className="travel-style-number">01</span>
+                                    <span className="travel-style-indicator" aria-hidden="true" />
+                                </span>
+                                <span className="travel-style-title">Slow &amp; Relaxed</span>
+                                <span className="travel-style-description">
+                                    Peaceful experiences, flexible schedules, quiet places and time to simply enjoy the journey.
+                                </span>
+                            </button>
+                            <button className="travel-style-card" type="button" aria-pressed="false">
+                                <span className="travel-style-card-top">
+                                    <span className="travel-style-number">02</span>
+                                    <span className="travel-style-indicator" aria-hidden="true" />
+                                </span>
+                                <span className="travel-style-title">Explore &amp; Discover</span>
+                                <span className="travel-style-description">
+                                    Famous attractions, cultural experiences, local highlights and discovering everything a destination has to offer.
+                                </span>
+                            </button>
+                            <button className="travel-style-card" type="button" aria-pressed="false">
+                                <span className="travel-style-card-top">
+                                    <span className="travel-style-number">03</span>
+                                    <span className="travel-style-indicator" aria-hidden="true" />
+                                </span>
+                                <span className="travel-style-title">Adventure Seeker</span>
+                                <span className="travel-style-description">
+                                    Outdoor exploration, exciting experiences, nature trails and adventurous activities.
+                                </span>
+                            </button>
+                            <button className="travel-style-card" type="button" aria-pressed="false">
+                                <span className="travel-style-card-top">
+                                    <span className="travel-style-number">04</span>
+                                    <span className="travel-style-indicator" aria-hidden="true" />
+                                </span>
+                                <span className="travel-style-title">Luxury Escape</span>
+                                <span className="travel-style-description">
+                                    Exceptional comfort, refined experiences, beautiful stays and a more luxurious way to travel.
+                                </span>
+                            </button>
+                        </div>
+
+                        <div className="planner-actions travel-preferences-actions">
+                            <button className="planner-button travel-preferences-button travel-preferences-back" type="button">
+                                <span aria-hidden="true">←</span> BACK
+                            </button>
+                            <button className="planner-button planner-button-light travel-preferences-button" type="button">
                                 CONTINUE <span aria-hidden="true">→</span>
                             </button>
                         </div>
