@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 function Footer() {
     return (
         <footer className="overflow-hidden bg-text text-white">
@@ -12,9 +14,9 @@ function Footer() {
 
                     <div className="max-w-sm">
 
-                        <a href="/" className="inline-block font-heading text-5xl tracking-tight text-white">
+                        <Link to="/" className="inline-block font-heading text-5xl tracking-tight text-white">
                             WanderWay<span className="text-primary-light">.</span>
-                        </a>
+                        </Link>
 
                         <p className="mt-6 max-w-xs text-sm leading-7 text-white/50">
                             Discover extraordinary places, embrace new experiences and find inspiration for your next adventure.
@@ -48,7 +50,7 @@ function Footer() {
 
                         <ul className="space-y-4 text-sm text-white/55">
 
-                            <li><a href="#explore" className="transition-colors hover:text-white">Destinations</a></li>
+                            <li><Link to="/explore" className="transition-colors hover:text-white">Destinations</Link></li>
                             <li><a href="#" className="transition-colors hover:text-white">Experiences</a></li>
                             <li><a href="#" className="transition-colors hover:text-white">Travel Guides</a></li>
                             <li><a href="#" className="transition-colors hover:text-white">Discover More</a></li>
@@ -87,10 +89,10 @@ function Footer() {
                             Somewhere out there, a new experience is waiting for you.
                         </p>
 
-                        <a href="#explore" className="mt-6 inline-flex items-center gap-3 text-xs font-bold tracking-wide text-white transition-colors hover:text-primary-light">
+                        <Link to="/explore" className="mt-6 inline-flex items-center gap-3 text-xs font-bold tracking-wide text-white transition-colors hover:text-primary-light">
                             FIND YOUR NEXT TRIP
                             <span>↗</span>
-                        </a>
+                        </Link>
 
                     </div>
 

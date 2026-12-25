@@ -38,7 +38,7 @@ function Navbar({ variant = 'standard' }) {
     const navLinks = [
         { name: 'Home', href: '/', number: '01' },
         { name: 'Explore', href: '/explore', number: '02' },
-        { name: 'Plan a Trip', href: '#plan', number: '03' },
+        { name: 'Plan a Trip', href: '/plan-trip', number: '03' },
         { name: 'About', href: '#about', number: '04' },
     ]
 
@@ -87,16 +87,14 @@ function Navbar({ variant = 'standard' }) {
                                 {link.href.startsWith('/') ? (
                                     <Link
                                         to={link.href}
-                                        className={`relative inline-block py-3 font-body text-[12px] font-semibold transition-colors duration-300 ${
+                                        className={`relative inline-block py-3 font-body text-[12px] font-semibold transition-colors duration-300 after:absolute after:bottom-0 after:left-0 after:h-px after:w-full after:origin-left after:bg-primary after:content-[""] after:transition-transform after:duration-300 ${
                                             isHomeVariant ? 'hover:text-accent-dark' : 'hover:text-primary'
                                         } ${
                                             isActive(link.href)
-                                                ? isHomeVariant
-                                                    ? 'text-primary after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-primary after:content-[""]'
-                                                    : 'text-primary after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-full after:bg-accent after:content-[""]'
+                                                ? 'text-primary after:scale-x-100'
                                                 : isHomeVariant
-                                                    ? 'text-primary/75'
-                                                    : 'text-muted'
+                                                    ? 'text-primary/75 after:scale-x-0'
+                                                    : 'text-muted after:scale-x-0'
                                         }`}
                                     >
                                         {link.name}
@@ -120,13 +118,13 @@ function Navbar({ variant = 'standard' }) {
 
                     {/* Desktop CTA */}
 
-                    <a
-                        href="#plan"
+                    <Link
+                        to="/plan-trip"
                         className={`max-[1023px]:hidden ${ctaClasses}`}
                     >
                         <span>Plan Your Journey</span>
                         <span className={iconClasses}>↗</span>
-                    </a>
+                    </Link>
 
                     {/* Mobile Menu Button */}
 
@@ -242,7 +240,9 @@ function Navbar({ variant = 'standard' }) {
                                         }`}
                                     >
 
-                                        <span className="transition-transform duration-300 group-hover:translate-x-1">
+                                        <span className={`relative inline-block transition-transform duration-300 after:absolute after:-bottom-1 after:left-0 after:h-px after:w-full after:origin-left after:bg-primary after:content-[""] after:transition-transform after:duration-300 group-hover:translate-x-1 ${
+                                            isActive(link.href) ? 'after:scale-x-100' : 'after:scale-x-0'
+                                        }`}>
                                             {link.name}
                                         </span>
 
@@ -290,14 +290,14 @@ function Navbar({ variant = 'standard' }) {
                         YOUR NEXT ADVENTURE STARTS HERE.
                     </p>
 
-                    <a
-                        href="#plan"
+                    <Link
+                        to="/plan-trip"
                         onClick={closeSidebar}
                         className={`min-h-[58px] w-full py-[10px] pl-5 pr-3 ${menuCtaClasses}`}
                     >
                         <span>Plan Your Journey</span>
                         <span className={menuIconClasses}>↗</span>
-                    </a>
+                    </Link>
 
                     <p className="mt-[26px] font-body text-[10px] font-semibold tracking-[1.5px] text-muted">
                         WANDERWAY © 2026
