@@ -1102,6 +1102,514 @@ function PlanTrip() {
                         }
                     }
 
+                    .trip-review {
+                        padding-block: 104px 92px;
+                        background: #f1eee7;
+                        color: #202c35;
+                    }
+
+                    .trip-review .trip-shell,
+                    .suggested-itinerary .trip-shell {
+                        width: min(calc(100% - 120px), 1200px);
+                    }
+
+                    .trip-review-intro {
+                        display: flex;
+                        align-items: flex-end;
+                        justify-content: space-between;
+                        gap: 38px;
+                        margin-bottom: 52px;
+                    }
+
+                    .trip-review-eyebrow,
+                    .itinerary-eyebrow {
+                        margin-bottom: 18px;
+                        font: 800 9px/1.4 'Manrope', sans-serif;
+                        letter-spacing: 2px;
+                    }
+
+                    .trip-review-eyebrow {
+                        color: #315c75;
+                    }
+
+                    .trip-review-heading,
+                    .itinerary-heading {
+                        font: 400 clamp(54px, 6.3vw, 82px)/0.94 'Instrument Serif', serif;
+                        letter-spacing: -0.045em;
+                    }
+
+                    .trip-review-description,
+                    .itinerary-description {
+                        max-width: 370px;
+                        font: 500 12px/1.9 'Manrope', sans-serif;
+                    }
+
+                    .trip-review-description {
+                        padding: 0 0 5px 22px;
+                        border-left: 1px solid rgba(49, 92, 117, 0.3);
+                        color: #687780;
+                    }
+
+                    .trip-review-destination {
+                        display: grid;
+                        grid-template-columns: minmax(0, 1fr) auto;
+                        align-items: end;
+                        gap: 24px;
+                        padding: 31px 0 32px;
+                        border-top: 1px solid rgba(49, 92, 117, 0.3);
+                        border-bottom: 1px solid rgba(49, 92, 117, 0.3);
+                    }
+
+                    .trip-review-label,
+                    .trip-review-note {
+                        color: #64757d;
+                        font: 800 8px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 1.8px;
+                    }
+
+                    .trip-review-destination-name {
+                        margin-top: 9px;
+                        color: #315c75;
+                        font: 400 clamp(60px, 8vw, 102px)/0.9 'Instrument Serif', serif;
+                        letter-spacing: -0.05em;
+                    }
+
+                    .trip-review-country {
+                        margin-top: 9px;
+                        color: #52616a;
+                        font: 700 9px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 2px;
+                        text-transform: uppercase;
+                    }
+
+                    .trip-review-note {
+                        padding-bottom: 8px;
+                        text-align: right;
+                    }
+
+                    .trip-review-grid {
+                        display: grid;
+                        grid-template-columns: repeat(5, minmax(0, 1fr));
+                    }
+
+                    .trip-review-item {
+                        min-width: 0;
+                        padding: 24px 18px 26px;
+                        border-right: 1px solid rgba(49, 92, 117, 0.2);
+                    }
+
+                    .trip-review-item:first-child {
+                        padding-left: 0;
+                    }
+
+                    .trip-review-item:last-child {
+                        padding-right: 0;
+                        border-right: 0;
+                    }
+
+                    .trip-review-value {
+                        display: block;
+                        margin-top: 11px;
+                        color: #202c35;
+                        font: 400 clamp(23px, 2.5vw, 32px)/1.1 'Instrument Serif', serif;
+                        overflow-wrap: anywhere;
+                    }
+
+                    .trip-review-actions {
+                        margin-top: 15px;
+                        border-color: rgba(49, 92, 117, 0.24);
+                    }
+
+                    .trip-review-back {
+                        border-color: rgba(49, 92, 117, 0.35);
+                        background: transparent;
+                        color: #315c75;
+                    }
+
+                    .trip-review-back:hover {
+                        background: rgba(49, 92, 117, 0.07);
+                    }
+
+                    .trip-review-generate {
+                        min-height: 54px;
+                        padding-inline: 25px;
+                        background: #315c75;
+                        color: #f1eee7;
+                    }
+
+                    .trip-review-generate:hover {
+                        background: #26495e;
+                    }
+
+                    .trip-review .planner-button:focus-visible,
+                    .itinerary-day:focus-visible {
+                        outline: 2px solid #315c75;
+                        outline-offset: 4px;
+                    }
+
+                    .suggested-itinerary {
+                        padding-block: 106px 112px;
+                        background: #203b4b;
+                        color: #f1eee7;
+                    }
+
+                    .itinerary-intro {
+                        display: grid;
+                        grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
+                        align-items: end;
+                        gap: 44px;
+                        margin-bottom: 56px;
+                    }
+
+                    .itinerary-eyebrow {
+                        color: #abc0c8;
+                    }
+
+                    .itinerary-heading {
+                        max-width: 720px;
+                    }
+
+                    .itinerary-description {
+                        max-width: 355px;
+                        margin-bottom: 4px;
+                        padding-left: 22px;
+                        border-left: 1px solid rgba(241, 238, 231, 0.28);
+                        color: rgba(241, 238, 231, 0.68);
+                    }
+
+                    .itinerary-route {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 18px;
+                        margin-bottom: 22px;
+                        padding-bottom: 15px;
+                        border-bottom: 1px solid rgba(241, 238, 231, 0.22);
+                        color: rgba(241, 238, 231, 0.67);
+                        font: 800 8px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 1.7px;
+                    }
+
+                    .itinerary-route strong {
+                        color: #f1eee7;
+                    }
+
+                    .itinerary-day {
+                        position: relative;
+                        display: grid;
+                        grid-template-columns: 122px minmax(0, 1fr);
+                        gap: 0 34px;
+                        padding: 27px 0 30px;
+                        border-bottom: 1px solid rgba(241, 238, 231, 0.2);
+                    }
+
+                    .itinerary-day-index {
+                        position: relative;
+                        display: flex;
+                        align-items: flex-start;
+                        gap: 13px;
+                        color: #abc0c8;
+                        font: 400 46px/0.9 'Instrument Serif', serif;
+                        letter-spacing: -0.045em;
+                    }
+
+                    .itinerary-day-index::after {
+                        position: absolute;
+                        top: 49px;
+                        bottom: -58px;
+                        left: 18px;
+                        width: 1px;
+                        background: rgba(241, 238, 231, 0.23);
+                        content: "";
+                    }
+
+                    .itinerary-day:last-child .itinerary-day-index::after {
+                        display: none;
+                    }
+
+                    .itinerary-day-content {
+                        min-width: 0;
+                    }
+
+                    .itinerary-day-title {
+                        font: 400 clamp(30px, 3.5vw, 42px)/1.05 'Instrument Serif', serif;
+                        letter-spacing: -0.025em;
+                    }
+
+                    .itinerary-day-description {
+                        max-width: 690px;
+                        margin-top: 8px;
+                        color: rgba(241, 238, 231, 0.67);
+                        font: 500 11px/1.8 'Manrope', sans-serif;
+                    }
+
+                    .itinerary-activities {
+                        display: grid;
+                        grid-template-columns: repeat(3, minmax(0, 1fr));
+                        gap: 18px;
+                        margin-top: 22px;
+                    }
+
+                    .itinerary-activity {
+                        min-width: 0;
+                        padding-top: 10px;
+                        border-top: 1px solid rgba(241, 238, 231, 0.24);
+                    }
+
+                    .itinerary-activity-time {
+                        display: block;
+                        margin-bottom: 5px;
+                        color: #abc0c8;
+                        font: 800 7px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 1.5px;
+                        text-transform: uppercase;
+                    }
+
+                    .itinerary-activity-name {
+                        color: #f1eee7;
+                        font: 500 10px/1.65 'Manrope', sans-serif;
+                    }
+
+                    .itinerary-day-featured {
+                        margin-inline: -20px;
+                        padding-inline: 20px;
+                        border: 1px solid rgba(241, 238, 231, 0.26);
+                        background: rgba(241, 238, 231, 0.055);
+                    }
+
+                    .itinerary-day-featured .itinerary-day-index {
+                        color: #f1eee7;
+                    }
+
+                    .itinerary-day-featured .itinerary-day-index::before {
+                        position: absolute;
+                        top: -10px;
+                        left: -20px;
+                        width: 2px;
+                        height: calc(100% + 20px);
+                        background: #abc0c8;
+                        content: "";
+                    }
+
+                    .itinerary-day-featured .itinerary-day-index::after {
+                        left: 18px;
+                    }
+
+                    @media (max-width: 900px) {
+                        .trip-review .trip-shell,
+                        .suggested-itinerary .trip-shell {
+                            width: calc(100% - 70px);
+                        }
+
+                        .trip-review {
+                            padding-block: 84px 74px;
+                        }
+
+                        .trip-review-intro {
+                            gap: 28px;
+                            margin-bottom: 40px;
+                        }
+
+                        .trip-review-heading,
+                        .itinerary-heading {
+                            font-size: clamp(50px, 7vw, 68px);
+                        }
+
+                        .trip-review-item {
+                            padding-inline: 13px;
+                        }
+
+                        .trip-review-value {
+                            font-size: clamp(21px, 2.8vw, 27px);
+                        }
+
+                        .suggested-itinerary {
+                            padding-block: 86px 92px;
+                        }
+
+                        .itinerary-intro {
+                            gap: 30px;
+                            margin-bottom: 43px;
+                        }
+
+                        .itinerary-day {
+                            grid-template-columns: 94px minmax(0, 1fr);
+                            column-gap: 22px;
+                        }
+                    }
+
+                    @media (max-width: 650px) {
+                        .trip-review .trip-shell,
+                        .suggested-itinerary .trip-shell {
+                            width: calc(100% - 42px);
+                        }
+
+                        .trip-review {
+                            padding-block: 72px 64px;
+                        }
+
+                        .trip-review-intro {
+                            display: block;
+                            margin-bottom: 32px;
+                        }
+
+                        .trip-review-eyebrow,
+                        .itinerary-eyebrow {
+                            margin-bottom: 14px;
+                            font-size: 8px;
+                            letter-spacing: 1.6px;
+                        }
+
+                        .trip-review-heading,
+                        .itinerary-heading {
+                            font-size: clamp(47px, 11.5vw, 62px);
+                            line-height: 0.98;
+                        }
+
+                        .trip-review-description {
+                            max-width: 440px;
+                            margin-top: 19px;
+                            padding: 0;
+                            border: 0;
+                            font-size: 11px;
+                        }
+
+                        .trip-review-destination {
+                            grid-template-columns: minmax(0, 1fr);
+                            align-items: start;
+                            gap: 16px;
+                            padding-block: 24px;
+                        }
+
+                        .trip-review-destination-name {
+                            font-size: clamp(64px, 16vw, 86px);
+                        }
+
+                        .trip-review-note {
+                            padding: 0;
+                            text-align: left;
+                        }
+
+                        .trip-review-grid {
+                            grid-template-columns: repeat(2, minmax(0, 1fr));
+                        }
+
+                        .trip-review-item,
+                        .trip-review-item:first-child,
+                        .trip-review-item:last-child {
+                            padding: 19px 12px 20px 0;
+                            border-right: 1px solid rgba(49, 92, 117, 0.2);
+                            border-bottom: 1px solid rgba(49, 92, 117, 0.2);
+                        }
+
+                        .trip-review-item:nth-child(2n) {
+                            padding-right: 0;
+                            padding-left: 16px;
+                            border-right: 0;
+                        }
+
+                        .trip-review-item:nth-last-child(-n + 2) {
+                            border-bottom: 0;
+                        }
+
+                        .trip-review-value {
+                            font-size: 27px;
+                        }
+
+                        .trip-review-actions {
+                            align-items: stretch;
+                            margin-top: 22px;
+                        }
+
+                        .trip-review-actions .planner-button {
+                            min-height: 48px;
+                            gap: 10px;
+                            padding-inline: 14px;
+                            font-size: 8px;
+                            letter-spacing: 0.8px;
+                        }
+
+                        .suggested-itinerary {
+                            padding-block: 74px 78px;
+                        }
+
+                        .itinerary-intro {
+                            grid-template-columns: minmax(0, 1fr);
+                            gap: 18px;
+                            margin-bottom: 37px;
+                        }
+
+                        .itinerary-description {
+                            max-width: 440px;
+                            padding: 0;
+                            border: 0;
+                            font-size: 11px;
+                        }
+
+                        .itinerary-route {
+                            margin-bottom: 10px;
+                            font-size: 7px;
+                            letter-spacing: 1.1px;
+                        }
+
+                        .itinerary-day,
+                        .itinerary-day-featured {
+                            grid-template-columns: 54px minmax(0, 1fr);
+                            gap: 0 15px;
+                            margin-inline: 0;
+                            padding: 23px 0 24px;
+                        }
+
+                        .itinerary-day-featured {
+                            padding-inline: 12px;
+                        }
+
+                        .itinerary-day-index {
+                            font-size: 34px;
+                        }
+
+                        .itinerary-day-index::after {
+                            top: 38px;
+                            bottom: -51px;
+                            left: 13px;
+                        }
+
+                        .itinerary-day-featured .itinerary-day-index::before {
+                            top: -9px;
+                            left: -12px;
+                            height: calc(100% + 18px);
+                        }
+
+                        .itinerary-day-featured .itinerary-day-index::after {
+                            left: 13px;
+                        }
+
+                        .itinerary-day-title {
+                            font-size: clamp(28px, 7vw, 36px);
+                        }
+
+                        .itinerary-day-description {
+                            font-size: 10px;
+                        }
+
+                        .itinerary-activities {
+                            grid-template-columns: minmax(0, 1fr);
+                            gap: 0;
+                            margin-top: 16px;
+                        }
+
+                        .itinerary-activity {
+                            display: grid;
+                            grid-template-columns: 78px minmax(0, 1fr);
+                            gap: 8px;
+                            padding-block: 8px;
+                        }
+
+                        .itinerary-activity-time {
+                            margin: 1px 0 0;
+                        }
+                    }
+
                     @media (prefers-reduced-motion: reduce) {
                         .travel-style-card,
                         .travel-style-indicator,
@@ -1388,6 +1896,176 @@ function PlanTrip() {
                             <button className="planner-button planner-button-light travel-preferences-button" type="button">
                                 CONTINUE <span aria-hidden="true">→</span>
                             </button>
+                        </div>
+                    </div>
+                </section>
+
+                <section className="trip-review" aria-labelledby="trip-review-heading">
+                    <div className="trip-shell">
+                        <div className="trip-review-intro">
+                            <div>
+                                <p className="trip-review-eyebrow">STEP 04 — YOUR JOURNEY AT A GLANCE</p>
+                                <h2 className="trip-review-heading" id="trip-review-heading">
+                                    Your Journey, Beautifully Planned.
+                                </h2>
+                            </div>
+                            <p className="trip-review-description">
+                                Take a final look at your travel preferences before discovering the journey we&apos;ve put together for you.
+                            </p>
+                        </div>
+
+                        <div className="trip-review-destination">
+                            <div>
+                                <p className="trip-review-label">DESTINATION</p>
+                                <p className="trip-review-destination-name">Kyoto</p>
+                                <p className="trip-review-country">Japan</p>
+                            </div>
+                            <p className="trip-review-note">A JOURNEY IN SEVEN CHAPTERS</p>
+                        </div>
+
+                        <div className="trip-review-grid" aria-label="Your trip preferences">
+                            <div className="trip-review-item">
+                                <p className="trip-review-label">TRIP DURATION</p>
+                                <span className="trip-review-value">1 Week</span>
+                            </div>
+                            <div className="trip-review-item">
+                                <p className="trip-review-label">TRAVEL COMPANIONS</p>
+                                <span className="trip-review-value">Friends</span>
+                            </div>
+                            <div className="trip-review-item">
+                                <p className="trip-review-label">PREFERRED SEASON</p>
+                                <span className="trip-review-value">Spring</span>
+                            </div>
+                            <div className="trip-review-item">
+                                <p className="trip-review-label">BUDGET PREFERENCE</p>
+                                <span className="trip-review-value">Moderate</span>
+                            </div>
+                            <div className="trip-review-item">
+                                <p className="trip-review-label">TRAVEL STYLE</p>
+                                <span className="trip-review-value">Slow &amp; Relaxed</span>
+                            </div>
+                        </div>
+
+                        <div className="planner-actions trip-review-actions">
+                            <button className="planner-button trip-review-back" type="button">
+                                <span aria-hidden="true">←</span> BACK / EDIT PREFERENCES
+                            </button>
+                            <button className="planner-button trip-review-generate" type="button">
+                                GENERATE MY TRIP <span aria-hidden="true">→</span>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <section className="suggested-itinerary" aria-labelledby="itinerary-heading">
+                    <div className="trip-shell">
+                        <div className="itinerary-intro">
+                            <div>
+                                <p className="itinerary-eyebrow">YOUR JOURNEY AWAITS</p>
+                                <h2 className="itinerary-heading" id="itinerary-heading">
+                                    A Journey Worth Remembering.
+                                </h2>
+                            </div>
+                            <p className="itinerary-description">
+                                A thoughtfully arranged itinerary designed around your destination and the way you love to travel.
+                            </p>
+                        </div>
+
+                        <div className="itinerary-route" aria-label="Seven days in Kyoto, Japan">
+                            <span><strong>KYOTO</strong> — JAPAN</span>
+                            <span>SEVEN DAYS, AT YOUR OWN PACE</span>
+                        </div>
+
+                        <div className="itinerary-days">
+                            <article className="itinerary-day itinerary-day-featured" aria-labelledby="itinerary-day-01">
+                                <span className="itinerary-day-index" aria-hidden="true">01</span>
+                                <div className="itinerary-day-content">
+                                    <h3 className="itinerary-day-title" id="itinerary-day-01">Arrival &amp; City Exploration</h3>
+                                    <p className="itinerary-day-description">Ease into Kyoto with a gentle first day, getting your bearings among lantern-lit lanes and the city&apos;s quiet charms.</p>
+                                    <ul className="itinerary-activities">
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Morning</span><span className="itinerary-activity-name">Arrive and settle into your machiya stay</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Afternoon</span><span className="itinerary-activity-name">Wander the historic streets of Gion</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Evening</span><span className="itinerary-activity-name">A first taste of Kyoto at Pontocho Alley</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article className="itinerary-day" aria-labelledby="itinerary-day-02">
+                                <span className="itinerary-day-index" aria-hidden="true">02</span>
+                                <div className="itinerary-day-content">
+                                    <h3 className="itinerary-day-title" id="itinerary-day-02">Cultural Experiences</h3>
+                                    <p className="itinerary-day-description">Discover the rituals and artistry that give Kyoto its distinctive spirit, with time to take it all in.</p>
+                                    <ul className="itinerary-activities">
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Morning</span><span className="itinerary-activity-name">Join a traditional tea ceremony</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Afternoon</span><span className="itinerary-activity-name">Explore the Kyoto National Museum</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Evening</span><span className="itinerary-activity-name">Listen for stories in Gion&apos;s old quarter</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article className="itinerary-day" aria-labelledby="itinerary-day-03">
+                                <span className="itinerary-day-index" aria-hidden="true">03</span>
+                                <div className="itinerary-day-content">
+                                    <h3 className="itinerary-day-title" id="itinerary-day-03">Temples &amp; Gardens</h3>
+                                    <p className="itinerary-day-description">A slower day among moss gardens, temple paths and the thoughtful beauty of Kyoto&apos;s sacred spaces.</p>
+                                    <ul className="itinerary-activities">
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Morning</span><span className="itinerary-activity-name">Walk the garden paths of Nanzen-ji</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Afternoon</span><span className="itinerary-activity-name">Find a quiet corner at Honen-in Temple</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Evening</span><span className="itinerary-activity-name">Watch the light fade along the Philosopher&apos;s Path</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article className="itinerary-day" aria-labelledby="itinerary-day-04">
+                                <span className="itinerary-day-index" aria-hidden="true">04</span>
+                                <div className="itinerary-day-content">
+                                    <h3 className="itinerary-day-title" id="itinerary-day-04">Local Food Exploration</h3>
+                                    <p className="itinerary-day-description">Follow the seasons through Kyoto&apos;s kitchens, from market stalls to a carefully prepared evening meal.</p>
+                                    <ul className="itinerary-activities">
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Morning</span><span className="itinerary-activity-name">Sample breakfast specialties at Nishiki Market</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Afternoon</span><span className="itinerary-activity-name">Pause for matcha and wagashi sweets</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Evening</span><span className="itinerary-activity-name">Share a seasonal kaiseki dinner</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article className="itinerary-day" aria-labelledby="itinerary-day-05">
+                                <span className="itinerary-day-index" aria-hidden="true">05</span>
+                                <div className="itinerary-day-content">
+                                    <h3 className="itinerary-day-title" id="itinerary-day-05">Nature &amp; Photography</h3>
+                                    <p className="itinerary-day-description">Trade city streets for river paths and mountain air, leaving plenty of room for unhurried moments.</p>
+                                    <ul className="itinerary-activities">
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Morning</span><span className="itinerary-activity-name">Explore the Arashiyama bamboo grove early</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Afternoon</span><span className="itinerary-activity-name">Follow the Katsura River at an easy pace</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Evening</span><span className="itinerary-activity-name">Photograph the hills in the soft evening light</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article className="itinerary-day" aria-labelledby="itinerary-day-06">
+                                <span className="itinerary-day-index" aria-hidden="true">06</span>
+                                <div className="itinerary-day-content">
+                                    <h3 className="itinerary-day-title" id="itinerary-day-06">Local Markets &amp; Shopping</h3>
+                                    <p className="itinerary-day-description">Meet the makers and bring home something meaningful, from hand-thrown ceramics to beautifully wrapped tea.</p>
+                                    <ul className="itinerary-activities">
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Morning</span><span className="itinerary-activity-name">Browse the stalls at To-ji temple market</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Afternoon</span><span className="itinerary-activity-name">Discover independent studios in Teramachi</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Evening</span><span className="itinerary-activity-name">Choose a keepsake along Shijo Street</span></li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article className="itinerary-day" aria-labelledby="itinerary-day-07">
+                                <span className="itinerary-day-index" aria-hidden="true">07</span>
+                                <div className="itinerary-day-content">
+                                    <h3 className="itinerary-day-title" id="itinerary-day-07">Relaxation &amp; Departure</h3>
+                                    <p className="itinerary-day-description">Make space for one last quiet morning before carrying the feeling of Kyoto with you on the way home.</p>
+                                    <ul className="itinerary-activities">
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Morning</span><span className="itinerary-activity-name">Enjoy a slow breakfast and final stroll</span></li>
+                                        <li className="itinerary-activity"><span className="itinerary-activity-time">Afternoon</span><span className="itinerary-activity-name">Collect your bags and depart at an easy pace</span></li>
+                                    </ul>
+                                </div>
+                            </article>
                         </div>
                     </div>
                 </section>
