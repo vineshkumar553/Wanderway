@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import Navbar from "../components/Navbar"
 import Footer from "../components/Sitefooter"
 
@@ -1610,6 +1611,192 @@ function PlanTrip() {
                         }
                     }
 
+                    .trip-epilogue {
+                        padding-block: clamp(78px, 9vw, 124px);
+                        background: var(--color-background);
+                        color: var(--color-text);
+                    }
+
+                    .trip-epilogue-inner {
+                        width: min(calc(100% - 120px), 1200px);
+                        margin-inline: auto;
+                    }
+
+                    .trip-epilogue-topline,
+                    .trip-epilogue-footline {
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 18px;
+                        font: 800 8px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 1.8px;
+                    }
+
+                    .trip-epilogue-topline {
+                        padding-bottom: 17px;
+                        border-bottom: 1px solid rgba(49, 92, 117, 0.24);
+                        color: rgba(32, 44, 53, 0.62);
+                    }
+
+                    .trip-epilogue-layout {
+                        display: grid;
+                        grid-template-columns: minmax(150px, 0.42fr) minmax(0, 1.58fr);
+                        align-items: center;
+                        gap: clamp(42px, 8vw, 112px);
+                        padding-block: clamp(43px, 6vw, 76px);
+                    }
+
+                    .trip-epilogue-mark {
+                        color: rgba(49, 92, 117, 0.14);
+                        font: italic 400 clamp(150px, 22vw, 275px)/0.68 'Instrument Serif', serif;
+                        letter-spacing: -0.09em;
+                    }
+
+                    .trip-epilogue-copy {
+                        max-width: 800px;
+                    }
+
+                    .trip-epilogue-eyebrow {
+                        margin-bottom: 19px;
+                        color: var(--color-primary);
+                        font: 800 9px/1.5 'Manrope', sans-serif;
+                        letter-spacing: 2px;
+                    }
+
+                    .trip-epilogue-heading {
+                        max-width: 800px;
+                        font: 400 clamp(58px, 7.8vw, 100px)/0.9 'Instrument Serif', serif;
+                        letter-spacing: -0.05em;
+                    }
+
+                    .trip-epilogue-heading em {
+                        color: var(--color-primary);
+                        font-weight: 400;
+                    }
+
+                    .trip-epilogue-description {
+                        max-width: 470px;
+                        margin-top: 23px;
+                        color: #687780;
+                        font: 500 12px/1.9 'Manrope', sans-serif;
+                    }
+
+                    .trip-epilogue-link {
+                        display: inline-flex;
+                        min-height: 54px;
+                        align-items: center;
+                        justify-content: space-between;
+                        gap: 30px;
+                        margin-top: 31px;
+                        padding: 7px 8px 7px 20px;
+                        border: 1px solid var(--color-primary);
+                        background: var(--color-primary);
+                        color: var(--color-background);
+                        font: 800 9px/1 'Manrope', sans-serif;
+                        letter-spacing: 1.35px;
+                        transition: color 180ms ease, background 180ms ease, border-color 180ms ease;
+                    }
+
+                    .trip-epilogue-link:hover {
+                        border-color: var(--color-accent-dark);
+                        background: var(--color-accent-dark);
+                        color: var(--color-background);
+                    }
+
+                    .trip-epilogue-link:focus-visible {
+                        outline: 2px solid var(--color-primary);
+                        outline-offset: 4px;
+                    }
+
+                    .trip-epilogue-arrow {
+                        display: grid;
+                        width: 36px;
+                        height: 36px;
+                        place-items: center;
+                        border: 1px solid rgba(241, 238, 231, 0.55);
+                        border-radius: 50%;
+                        font: 500 17px/1 'Manrope', sans-serif;
+                        transition: transform 180ms ease, border-color 180ms ease;
+                    }
+
+                    .trip-epilogue-link:hover .trip-epilogue-arrow {
+                        transform: translate(2px, -2px);
+                        border-color: rgba(241, 238, 231, 0.75);
+                    }
+
+                    .trip-epilogue-footline {
+                        padding-top: 17px;
+                        border-top: 1px solid rgba(49, 92, 117, 0.24);
+                        color: rgba(32, 44, 53, 0.55);
+                    }
+
+                    @media (max-width: 900px) {
+                        .trip-epilogue-inner {
+                            width: calc(100% - 70px);
+                        }
+
+                        .trip-epilogue-layout {
+                            grid-template-columns: minmax(120px, 0.38fr) minmax(0, 1.62fr);
+                            gap: 34px;
+                        }
+                    }
+
+                    @media (max-width: 650px) {
+                        .trip-epilogue {
+                            padding-block: 72px;
+                        }
+
+                        .trip-epilogue-inner {
+                            width: calc(100% - 42px);
+                        }
+
+                        .trip-epilogue-topline,
+                        .trip-epilogue-footline {
+                            font-size: 7px;
+                            letter-spacing: 1.1px;
+                        }
+
+                        .trip-epilogue-layout {
+                            grid-template-columns: minmax(0, 1fr);
+                            gap: 18px;
+                            padding-block: 36px 39px;
+                        }
+
+                        .trip-epilogue-mark {
+                            font-size: 114px;
+                            line-height: 0.72;
+                        }
+
+                        .trip-epilogue-eyebrow {
+                            margin-bottom: 15px;
+                            font-size: 8px;
+                            letter-spacing: 1.6px;
+                        }
+
+                        .trip-epilogue-heading {
+                            font-size: clamp(54px, 12.4vw, 70px);
+                            line-height: 0.94;
+                        }
+
+                        .trip-epilogue-description {
+                            margin-top: 17px;
+                            font-size: 11px;
+                        }
+
+                        .trip-epilogue-link {
+                            min-height: 50px;
+                            gap: 18px;
+                            margin-top: 23px;
+                            padding-left: 15px;
+                            font-size: 8px;
+                            letter-spacing: 1px;
+                        }
+
+                        .trip-epilogue-footline span:last-child {
+                            text-align: right;
+                        }
+                    }
+
                     @media (prefers-reduced-motion: reduce) {
                         .travel-style-card,
                         .travel-style-indicator,
@@ -1624,7 +1811,9 @@ function PlanTrip() {
                         .destination-search,
                         .planner-button,
                         .trip-option,
-                        .destination-option {
+                        .destination-option,
+                        .trip-epilogue-link,
+                        .trip-epilogue-arrow {
                             transition: none;
                         }
                     }
@@ -2066,6 +2255,37 @@ function PlanTrip() {
                                     </ul>
                                 </div>
                             </article>
+                        </div>
+                    </div>
+                </section>
+
+                <section className="trip-epilogue" aria-labelledby="trip-epilogue-heading">
+                    <div className="trip-epilogue-inner">
+                        <div className="trip-epilogue-topline">
+                            <span>WANDERWAY — THE JOURNEY JOURNAL</span>
+                            <span>05 / THE OPEN ROAD</span>
+                        </div>
+
+                        <div className="trip-epilogue-layout">
+                            <span className="trip-epilogue-mark" aria-hidden="true">A</span>
+                            <div className="trip-epilogue-copy">
+                                <p className="trip-epilogue-eyebrow">THE WANDERWAY STORY</p>
+                                <h2 className="trip-epilogue-heading" id="trip-epilogue-heading">
+                                    Travel is richer when we <em>leave room for wonder</em>
+                                </h2>
+                                <p className="trip-epilogue-description">
+                                    WanderWay began with a simple belief: travel feels richer when we slow down, follow our curiosity, and make room for the unexpected. Discover the story and philosophy behind our way of travelling
+                                </p>
+                                <Link className="trip-epilogue-link" to="/about">
+                                    <span>Discover Our Story</span>
+                                    <span className="trip-epilogue-arrow" aria-hidden="true">→</span>
+                                </Link>
+                            </div>
+                        </div>
+
+                        <div className="trip-epilogue-footline">
+                            <span>GO WITH CURIOSITY</span>
+                            <span>COME BACK WITH A STORY</span>
                         </div>
                     </div>
                 </section>
