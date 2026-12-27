@@ -5,6 +5,7 @@ function Navbar({ variant = 'standard' }) {
     const [isOpen, setIsOpen] = useState(false)
     const location = useLocation()
     const isExplorePage = location.pathname === '/explore'
+    const isAboutPage = location.pathname.toLowerCase() === '/about'
     const isHomeVariant = variant === 'home'
 
     const closeSidebar = () => {
@@ -39,7 +40,7 @@ function Navbar({ variant = 'standard' }) {
         { name: 'Home', href: '/', number: '01' },
         { name: 'Explore', href: '/explore', number: '02' },
         { name: 'Plan a Trip', href: '/plan-trip', number: '03' },
-        { name: 'About', href: '#about', number: '04' },
+        { name: 'About', href: '/about', number: '04' },
     ]
 
     const logoClasses = 'shrink-0 font-heading text-[35px] leading-none tracking-[-1px] text-primary no-underline max-[600px]:text-[32px]'
@@ -60,15 +61,17 @@ function Navbar({ variant = 'standard' }) {
         ? 'flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#F1EEE7] text-base text-primary transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5'
         : iconClasses
 
-    const isActive = (href) => location.pathname === href
+    const isActive = (href) => location.pathname.toLowerCase() === href.toLowerCase()
 
     return (
         <>
             {/* Navbar */}
 
             <nav className={`absolute left-0 top-0 z-[100] w-full ${
-                isHomeVariant ? 'border-b border-primary/15 bg-[#F1EEE7]' : 'border-b border-primary/15'
-            } ${isExplorePage ? 'bg-[#E9E4DA]' : isHomeVariant ? '' : 'bg-transparent'}`}>
+                isAboutPage
+                    ? 'border-b border-primary/15 bg-background'
+                    : isHomeVariant ? 'border-b border-primary/15 bg-[#F1EEE7]' : 'border-b border-primary/15'
+            } ${isExplorePage ? 'bg-[#E9E4DA]' : isHomeVariant || isAboutPage ? '' : 'bg-transparent'}`}>
 
                 <div className="mx-auto flex h-[76px] w-full max-w-[1440px] items-center justify-between px-[60px] max-[1023px]:px-[35px] max-[600px]:h-[68px] max-[600px]:px-[21px]">
 
@@ -142,7 +145,9 @@ function Navbar({ variant = 'standard' }) {
                         }`}
                     >
                         <span className="h-[2px] w-5 rounded-full bg-primary" />
-                        <span className={`h-[2px] w-5 rounded-full ${isHomeVariant ? 'bg-primary/65' : 'bg-accent'}`} />
+                        <span className={`h-[2px] w-5 rounded-full ${
+                            isHomeVariant ? 'bg-primary/65' : 'bg-accent'
+                        }`} />
                     </button>
 
                 </div>
@@ -171,7 +176,9 @@ function Navbar({ variant = 'standard' }) {
                 aria-hidden={!isOpen}
                 inert={!isOpen}
                 className={`fixed right-0 top-0 z-[201] flex h-screen h-[100dvh] w-[min(420px,88vw)] flex-col overflow-y-auto p-[34px] shadow-[-15px_0_50px_rgba(32,44,53,0.12)] transition-transform duration-[400ms] [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none max-[600px]:px-[22px] max-[600px]:py-[26px] ${
-                    isHomeVariant
+                    isAboutPage
+                        ? 'border-l border-primary/15 bg-background'
+                        : isHomeVariant
                     ? 'border-l border-primary/15 bg-[#F1EEE7]'
                         : isExplorePage
                             ? 'border-l border-primary/15 bg-[#E9E4DA]'
