@@ -5,7 +5,6 @@ function Navbar({ variant = 'standard' }) {
     const [isOpen, setIsOpen] = useState(false)
     const location = useLocation()
     const isExplorePage = location.pathname === '/explore'
-    const isAboutPage = location.pathname.toLowerCase() === '/about'
     const isHomeVariant = variant === 'home'
 
     const closeSidebar = () => {
@@ -46,20 +45,14 @@ function Navbar({ variant = 'standard' }) {
     const logoClasses = 'shrink-0 font-heading text-[35px] leading-none tracking-[-1px] text-primary no-underline max-[600px]:text-[32px]'
 
     const ctaClasses = isHomeVariant
-        ? 'group inline-flex min-h-[46px] items-center justify-between gap-4 whitespace-nowrap rounded-full border border-primary bg-primary py-2 pl-5 pr-2 font-body text-[11px] font-extrabold text-[#F1EEE7] no-underline transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-dark hover:bg-accent-dark'
-        : 'group inline-flex min-h-[46px] items-center justify-between gap-4 whitespace-nowrap rounded-full border border-primary bg-primary py-2 pl-6 pr-2 font-body text-[11px] font-extrabold text-white no-underline transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-dark hover:bg-accent-dark'
+        ? 'group inline-flex min-h-[46px] items-center justify-between gap-4 whitespace-nowrap rounded-full border border-primary bg-primary py-2 pl-5 pr-2 font-body text-[11px] font-extrabold text-background no-underline transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-dark hover:bg-accent-dark'
+        : 'group inline-flex min-h-[46px] items-center justify-between gap-4 whitespace-nowrap rounded-full border border-primary bg-primary py-2 pl-6 pr-2 font-body text-[11px] font-extrabold text-background no-underline transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-dark hover:bg-accent-dark'
 
-    const iconClasses = `flex h-8 w-8 shrink-0 items-center justify-center rounded-full ${
-        isHomeVariant ? 'bg-[#F1EEE7] text-primary' : 'bg-background text-primary'
-    } text-base transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5`
+    const iconClasses = 'flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-background text-base text-primary transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5'
 
     const menuCtaClasses = isHomeVariant
-        ? 'group inline-flex min-h-[46px] items-center justify-between gap-4 whitespace-nowrap rounded-full border border-primary bg-primary py-2 pl-5 pr-2 font-body text-[11px] font-extrabold text-[#F1EEE7] no-underline transition-colors duration-300 hover:border-accent-dark hover:bg-accent-dark'
+        ? 'group inline-flex min-h-[46px] items-center justify-between gap-4 whitespace-nowrap rounded-full border border-primary bg-primary py-2 pl-5 pr-2 font-body text-[11px] font-extrabold text-background no-underline transition-colors duration-300 hover:border-accent-dark hover:bg-accent-dark'
         : ctaClasses
-
-    const menuIconClasses = isHomeVariant
-        ? 'flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#F1EEE7] text-base text-primary transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5'
-        : iconClasses
 
     const isActive = (href) => location.pathname.toLowerCase() === href.toLowerCase()
 
@@ -67,11 +60,7 @@ function Navbar({ variant = 'standard' }) {
         <>
             {/* Navbar */}
 
-            <nav className={`absolute left-0 top-0 z-[100] w-full ${
-                isAboutPage
-                    ? 'border-b border-primary/15 bg-background'
-                    : isHomeVariant ? 'border-b border-primary/15 bg-[#F1EEE7]' : 'border-b border-primary/15'
-            } ${isExplorePage ? 'bg-[#E9E4DA]' : isHomeVariant || isAboutPage ? '' : 'bg-transparent'}`}>
+            <nav className="absolute left-0 top-0 z-[100] w-full border-b border-primary/15 bg-background">
 
                 <div className="mx-auto flex h-[76px] w-full max-w-[1440px] items-center justify-between px-[60px] max-[1023px]:px-[35px] max-[600px]:h-[68px] max-[600px]:px-[21px]">
 
@@ -138,7 +127,7 @@ function Navbar({ variant = 'standard' }) {
                         aria-expanded={isOpen}
                         className={`hidden h-[44px] w-[44px] flex-col items-center justify-center gap-[6px] rounded-full border transition-all duration-200 max-[1023px]:flex ${
                             isExplorePage
-                                ? 'border-primary/30 bg-[#E9E4DA] hover:bg-[#DDD7CC]'
+                                ? 'border-primary/30 bg-background-secondary hover:bg-border'
                                 : 'border-primary/30 bg-primary/5 hover:bg-accent/10'
                         } ${
                             isOpen ? 'pointer-events-none opacity-0' : 'opacity-100'
@@ -175,15 +164,7 @@ function Navbar({ variant = 'standard' }) {
             <aside
                 aria-hidden={!isOpen}
                 inert={!isOpen}
-                className={`fixed right-0 top-0 z-[201] flex h-screen h-[100dvh] w-[min(420px,88vw)] flex-col overflow-y-auto p-[34px] shadow-[-15px_0_50px_rgba(32,44,53,0.12)] transition-transform duration-[400ms] [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none max-[600px]:px-[22px] max-[600px]:py-[26px] ${
-                    isAboutPage
-                        ? 'border-l border-primary/15 bg-background'
-                        : isHomeVariant
-                    ? 'border-l border-primary/15 bg-[#F1EEE7]'
-                        : isExplorePage
-                            ? 'border-l border-primary/15 bg-[#E9E4DA]'
-                            : 'border-l border-primary/15 bg-background/95 backdrop-blur-2xl'
-                } ${
+                className={`fixed right-0 top-0 z-[201] flex h-screen h-[100dvh] w-[min(420px,88vw)] flex-col overflow-y-auto border-l border-primary/15 bg-background p-[34px] shadow-[-15px_0_50px_rgba(38,50,56,0.12)] transition-transform duration-[400ms] [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none max-[600px]:px-[22px] max-[600px]:py-[26px] ${
                     isOpen
                         ? 'visible translate-x-0'
                         : 'invisible translate-x-[105%]'
@@ -208,8 +189,8 @@ function Navbar({ variant = 'standard' }) {
                         aria-label="Close navigation"
                         className={`flex h-10 w-10 items-center justify-center rounded-full border text-[26px] leading-none transition-all duration-300 ${
                             isHomeVariant
-                                ? 'border-primary/25 bg-white/50 text-primary hover:border-accent hover:bg-accent/10'
-                                : 'border-border bg-white/50 text-text hover:border-accent hover:bg-accent/10'
+                                ? 'border-primary/25 bg-background-secondary/70 text-primary hover:border-accent hover:bg-background-secondary'
+                                : 'border-border bg-background-secondary/70 text-text hover:border-accent hover:bg-background-secondary'
                         }`}
                     >
                         ×
@@ -240,10 +221,10 @@ function Navbar({ variant = 'standard' }) {
                                             isHomeVariant
                                                 ? isActive(link.href)
                                                     ? 'border-primary/30 bg-primary/10 text-primary'
-                                                    : 'border-primary/15 bg-white/40 text-text hover:border-accent/50 hover:bg-white/70'
+                                                    : 'border-primary/15 bg-background-secondary/65 text-text hover:border-accent/50 hover:bg-background-secondary'
                                                 : isActive(link.href)
                                                     ? 'border-accent/40 bg-accent/10 text-primary shadow-sm'
-                                                    : 'border-primary/10 bg-white/40 text-text hover:border-accent/50 hover:bg-white/70'
+                                                    : 'border-primary/10 bg-background-secondary/65 text-text hover:border-accent/50 hover:bg-background-secondary'
                                         }`}
                                     >
 
@@ -266,7 +247,7 @@ function Navbar({ variant = 'standard' }) {
                                     <a
                                         href={link.href}
                                         onClick={closeSidebar}
-                                        className="group flex min-h-[64px] items-center justify-between gap-[18px] rounded-[12px] border border-primary/15 bg-white/40 px-[17px] py-[14px] font-heading text-[27px] text-text no-underline transition-all duration-300 hover:border-accent/50 hover:bg-white/70 max-[600px]:min-h-[60px] max-[600px]:text-[25px]"
+                                        className="group flex min-h-[64px] items-center justify-between gap-[18px] rounded-[12px] border border-primary/15 bg-background-secondary/65 px-[17px] py-[14px] font-heading text-[27px] text-text no-underline transition-all duration-300 hover:border-accent/50 hover:bg-background-secondary max-[600px]:min-h-[60px] max-[600px]:text-[25px]"
                                     >
 
                                         <span className="transition-transform duration-300 group-hover:translate-x-1">
@@ -303,7 +284,7 @@ function Navbar({ variant = 'standard' }) {
                         className={`min-h-[58px] w-full py-[10px] pl-5 pr-3 ${menuCtaClasses}`}
                     >
                         <span>Plan Your Journey</span>
-                        <span className={menuIconClasses}>↗</span>
+                        <span className={iconClasses}>↗</span>
                     </Link>
 
                     <p className="mt-[26px] font-body text-[10px] font-semibold tracking-[1.5px] text-muted">

@@ -1,6 +1,6 @@
 function DestinationCard({ destination }) {
     return (
-        <article className="group h-full overflow-hidden rounded-2xl border border-[#D9E4E9] bg-white transition-all duration-500 hover:-translate-y-2 hover:shadow-xl hover:shadow-[#202C35]/10">
+        <article className="group h-full overflow-hidden rounded-2xl border border-border bg-background-secondary transition-all duration-500 hover:-translate-y-2 hover:shadow-xl hover:shadow-text/10">
             {/* Image */}
             <div className="relative h-[340px] w-full overflow-hidden rounded-t-2xl">
 
@@ -12,7 +12,7 @@ function DestinationCard({ destination }) {
 
                 <div className="absolute inset-0 bg-gradient-to-t from-[#14232D]/80 via-[#14232D]/10 to-transparent" />
 
-                <span className="absolute left-6 top-6 rounded-full border border-white/40 bg-white/95 px-4 py-2 text-[9px] font-bold uppercase tracking-[0.18em] text-[#315C75]">
+                <span className="absolute left-6 top-6 rounded-full border border-white/40 bg-background/95 px-4 py-2 text-[9px] font-bold uppercase tracking-[0.18em] text-primary">
                     {destination.category}
                 </span>
 
@@ -33,20 +33,20 @@ function DestinationCard({ destination }) {
             </div>
 
             {/* Details */}
-            <div className="border-b border-[#D9E4E9] px-6 py-6 sm:px-7">
+            <div className="border-b border-border px-6 py-6 sm:px-7">
 
                 <p className="mb-6 text-sm leading-7 text-[#697780]">
                     {destination.description}
                 </p>
 
-                <div className="flex items-center justify-between border-t border-[#D9E4E9] pt-5">
+                <div className="flex items-center justify-between border-t border-border pt-5">
 
                     <div>
                         <p className="mb-2 text-[9px] font-bold uppercase tracking-[0.18em] text-[#89959C]">
                             Best Time To Visit
                         </p>
 
-                        <p className="text-xs font-medium text-[#202C35]">
+                        <p className="text-xs font-medium text-text">
                             {destination.bestTime}
                         </p>
                     </div>

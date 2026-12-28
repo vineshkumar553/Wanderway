@@ -12,7 +12,7 @@ function Home() {
             <main>
                 {/* Hero Section */}
 
-                <section className="relative flex min-h-[min(900px,100svh)] flex-col justify-between overflow-hidden bg-[#F1EEE7] pt-[68px] text-text md:pt-[76px]">
+                <section className="relative flex min-h-[min(900px,100svh)] flex-col justify-between overflow-hidden bg-background pt-[68px] text-text md:pt-[76px]">
 
                     <style>{`
         @keyframes beyond-reveal {
@@ -62,7 +62,7 @@ function Home() {
                                 </p>
                                 <Link
                                     to="/explore"
-                                    className="group mt-7 inline-flex min-h-12 items-center gap-4 rounded-full border border-primary bg-primary px-6 py-3 text-[10px] font-extrabold tracking-[0.12em] text-[#F1EEE7] transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-dark hover:bg-accent-dark sm:mt-8 sm:text-xs motion-reduce:transition-none"
+                                    className="group mt-7 inline-flex min-h-12 items-center gap-4 rounded-full border border-primary bg-primary px-6 py-3 text-[10px] font-extrabold tracking-[0.12em] text-background transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-dark hover:bg-accent-dark sm:mt-8 sm:text-xs motion-reduce:transition-none"
                                 >
                                     EXPLORE DESTINATIONS
                                     <span className="text-lg transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 motion-reduce:transition-none">
@@ -582,7 +582,7 @@ function Home() {
 
             {/* Final CTA */}
 
-            <section className="relative isolate overflow-hidden bg-[#F1EEE7] py-20 text-text sm:py-24 md:py-32">
+            <section className="relative isolate overflow-hidden bg-background-secondary py-20 text-text sm:py-24 md:py-32">
                 <div aria-hidden="true" className="pointer-events-none absolute -right-10 top-1/2 -translate-y-1/2 select-none font-heading text-[220px] leading-none tracking-[-0.08em] text-primary/[0.055] sm:right-6 sm:text-[300px] md:right-[8%] md:text-[360px]">
                     02
                 </div>

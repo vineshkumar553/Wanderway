@@ -56,7 +56,7 @@ function Explore() {
             <Navbar />
 
             <main>
-                <section className="relative isolate flex min-h-[min(860px,100svh)] flex-col overflow-hidden bg-[#E9E4DA] text-text">
+                <section className="relative isolate flex min-h-[min(860px,100svh)] flex-col overflow-hidden bg-background text-text">
                     <style>{`
                         @keyframes explore-reveal {
                             from { opacity: 0; transform: translateY(18px); }
@@ -141,7 +141,7 @@ function Explore() {
 
                 <section
                     id="destination-search"
-                    className="bg-[#F1EEE7] py-16 text-[#202C35] sm:py-20 lg:py-24"
+                    className="bg-background-secondary py-16 text-text sm:py-20 lg:py-24"
                 >
                     <div className="page-container [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px]">
                         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end lg:gap-12">
@@ -157,7 +157,7 @@ function Explore() {
                                 </p>
                             </div>
 
-                            <div className="flex min-h-[60px] w-full items-center gap-4 border-b border-primary/30 bg-white/55 px-4 transition-colors duration-300 focus-within:border-primary lg:max-w-[480px] sm:px-5">
+                            <div className="flex min-h-[60px] w-full items-center gap-4 border-b border-primary/30 bg-background/80 px-4 transition-colors duration-300 focus-within:border-primary lg:max-w-[480px] sm:px-5">
                                 <svg
                                     aria-hidden="true"
                                     viewBox="0 0 24 24"
@@ -189,7 +189,7 @@ function Explore() {
                                         onClick={() => setSelectedCategory(category)}
                                         className={`min-h-[39px] border px-4 font-body text-[10px] font-semibold transition-all duration-300 hover:-translate-y-0.5 sm:px-[18px] sm:text-[11px] ${selectedCategory === category
                                             ? 'border-primary bg-primary text-white'
-                                            : 'border-primary/20 bg-white/35 text-muted hover:border-primary/50 hover:bg-white/70 hover:text-primary'
+                                            : 'border-primary/20 bg-background/70 text-muted hover:border-primary/50 hover:bg-background hover:text-primary'
                                             }`}
                                     >
                                         {category}
@@ -202,7 +202,7 @@ function Explore() {
                                     aria-label="Select a region"
                                     value={selectedRegion}
                                     onChange={(e) => setSelectedRegion(e.target.value)}
-                                    className="min-h-[46px] w-full cursor-pointer appearance-none border border-primary/20 bg-white/50 px-4 pr-10 font-body text-[11px] font-semibold tracking-wide text-text outline-none transition-all duration-300 hover:border-primary/50 hover:bg-white/80 focus:border-primary focus:bg-white"
+                                    className="min-h-[46px] w-full cursor-pointer appearance-none border border-primary/20 bg-background/80 px-4 pr-10 font-body text-[11px] font-semibold tracking-wide text-text outline-none transition-all duration-300 hover:border-primary/50 hover:bg-background focus:border-primary focus:bg-background"
                                 >
                                     {regions.map((region) => (
                                         <option key={region} value={region}>
@@ -232,7 +232,7 @@ function Explore() {
                 <section className="py-20 sm:py-24">
                     <div className="page-container">
 
-                        <h2 className="mb-12 font-serif text-4xl text-[#202C35] sm:text-5xl">
+                        <h2 className="mb-12 font-serif text-4xl text-text sm:text-5xl">
                             Explore Destinations
                         </h2>
 
@@ -264,33 +264,33 @@ function Explore() {
                     </div>
                 </section>
 
-                <section className="relative isolate flex min-h-[620px] items-center overflow-hidden bg-[#315C75] py-20 text-[#F1EEE7] sm:min-h-[680px] sm:py-24">
+                <section className="relative isolate flex min-h-[620px] items-center overflow-hidden bg-[#315C75] py-20 text-background sm:min-h-[680px] sm:py-24">
                     <div
                         aria-hidden="true"
                         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_78%_22%,rgba(155,187,201,0.2),transparent_42%),linear-gradient(135deg,rgba(38,73,94,0.55),transparent_58%,rgba(38,73,94,0.3))]"
                     />
                     <div
                         aria-hidden="true"
-                        className="pointer-events-none absolute -right-[17rem] top-1/2 -z-10 h-[42rem] w-[42rem] -translate-y-1/2 rounded-full border border-[#F1EEE7]/10 sm:-right-[9rem]"
+                        className="pointer-events-none absolute -right-[17rem] top-1/2 -z-10 h-[42rem] w-[42rem] -translate-y-1/2 rounded-full border border-background/10 sm:-right-[9rem]"
                     />
                     <div
                         aria-hidden="true"
-                        className="pointer-events-none absolute -right-[12rem] top-1/2 -z-10 h-[32rem] w-[32rem] -translate-y-1/2 rounded-full border border-[#F1EEE7]/[0.07] sm:-right-[4rem]"
+                        className="pointer-events-none absolute -right-[12rem] top-1/2 -z-10 h-[32rem] w-[32rem] -translate-y-1/2 rounded-full border border-background/[0.07] sm:-right-[4rem]"
                     />
 
                     <div className="page-container relative z-10 [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px]">
-                        <div className="mb-12 flex items-center gap-4 border-b border-[#F1EEE7]/20 pb-5 sm:mb-16 sm:pb-6">
+                        <div className="mb-12 flex items-center gap-4 border-b border-background/20 pb-5 sm:mb-16 sm:pb-6">
                             <span className="h-[7px] w-[7px] rounded-full bg-[#9BBBC9]" />
-                            <p className="font-body text-[9px] font-extrabold tracking-[0.22em] text-[#F1EEE7]/80 sm:text-[10px]">
+                            <p className="font-body text-[9px] font-extrabold tracking-[0.22em] text-background/80 sm:text-[10px]">
                                 READY FOR YOUR NEXT ADVENTURE?
                             </p>
-                            <span className="ml-auto hidden font-body text-[9px] font-semibold tracking-[0.18em] text-[#F1EEE7]/45 sm:block">
+                            <span className="ml-auto hidden font-body text-[9px] font-semibold tracking-[0.18em] text-background/45 sm:block">
                                 WANDERWAY JOURNAL&nbsp;&nbsp; / &nbsp;&nbsp;02
                             </span>
                         </div>
 
                         <div className="grid items-end gap-10 lg:grid-cols-12 lg:gap-8">
-                            <h2 className="max-w-[950px] font-heading text-[clamp(3.6rem,10vw,9rem)] leading-[0.88] tracking-[-0.055em] text-[#F1EEE7] lg:col-span-9">
+                            <h2 className="max-w-[950px] font-heading text-[clamp(3.6rem,10vw,9rem)] leading-[0.88] tracking-[-0.055em] text-background lg:col-span-9">
                                 <span className="block">Somewhere New</span>
                                 <span className="mt-2 block pl-[8vw] italic text-[#D8E4E6] sm:mt-4 sm:pl-[10vw] lg:pl-[8vw]">
                                     Is Calling.
@@ -299,23 +299,23 @@ function Explore() {
 
                             <div className="max-w-[360px] lg:col-span-3 lg:col-start-10 lg:mb-2">
                                 <span className="mb-5 block h-px w-10 bg-[#9BBBC9]" />
-                                <p className="font-body text-[13px] leading-7 text-[#F1EEE7]/75 sm:text-sm sm:leading-8">
+                                <p className="font-body text-[13px] leading-7 text-background/75 sm:text-sm sm:leading-8">
                                     The world is full of places waiting to be discovered. Find the destination that speaks to you and start imagining your next journey.
                                 </p>
                             </div>
                         </div>
 
-                        <div className="mt-12 flex flex-col items-start gap-8 border-t border-[#F1EEE7]/20 pt-6 sm:mt-16 sm:flex-row sm:items-center sm:justify-between sm:pt-7">
+                        <div className="mt-12 flex flex-col items-start gap-8 border-t border-background/20 pt-6 sm:mt-16 sm:flex-row sm:items-center sm:justify-between sm:pt-7">
                             <a
                                 href="#destination-search"
-                                className="group inline-flex min-h-[52px] items-center gap-5 rounded-full border border-[#F1EEE7]/70 px-6 py-3 font-body text-[10px] font-extrabold tracking-[0.14em] text-[#F1EEE7] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#F1EEE7] hover:bg-[#F1EEE7] hover:text-primary motion-reduce:transition-none sm:min-h-[56px] sm:px-7 sm:text-[11px]"
+                                className="group inline-flex min-h-[52px] items-center gap-5 rounded-full border border-background/70 px-6 py-3 font-body text-[10px] font-extrabold tracking-[0.14em] text-background transition-all duration-300 hover:-translate-y-0.5 hover:border-background hover:bg-background hover:text-primary motion-reduce:transition-none sm:min-h-[56px] sm:px-7 sm:text-[11px]"
                             >
                                 <span>EXPLORE THE WORLD AGAIN</span>
                                 <span className="text-base transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none">
                                     →
                                 </span>
                             </a>
-                            <span className="font-body text-[8px] font-semibold tracking-[0.2em] text-[#F1EEE7]/45 sm:text-[9px]">
+                            <span className="font-body text-[8px] font-semibold tracking-[0.2em] text-background/45 sm:text-[9px]">
                                 FOLLOW WHAT CALLS YOU
                             </span>
                         </div>

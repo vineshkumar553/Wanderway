@@ -6,15 +6,16 @@
 
 @theme {
     /* Colors */
-    --color-background: #F1EEE7;
+    --color-background: #FAF8F3;
+    --color-background-secondary: #F0EDE5;
     --color-primary: #315C75;
     --color-primary-light: #9BBBC9;
     --color-accent: #315C75;
     --color-accent-dark: #26495E;
-    --color-text: #202C35;
+    --color-text: #263238;
     --color-muted: #71818B;
     --color-white: #FFFFFF;
-    --color-border: #D9E4E9;
+    --color-border: #E5E0D6;
 
     /* Typography */
     --font-heading: 'Instrument Serif', serif;
@@ -28,7 +29,7 @@
   --page-gutter: 24px;
   --section-spacing: 100px;
 
-  --border-color: #D9E4E9;
+  --border-color: #E5E0D6;
   --border-radius: 12px;
 }
 
