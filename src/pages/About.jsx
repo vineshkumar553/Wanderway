@@ -186,6 +186,76 @@ function About() {
                         </div>
                     </div>
                 </section>
+
+                <section
+                    aria-labelledby="about-philosophy-title"
+                    className="relative overflow-hidden bg-background py-20 text-text sm:py-24 lg:py-32"
+                >
+                    <div className="page-container [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px]">
+                        <div className="mb-12 flex items-center justify-between gap-6 border-b border-primary/20 pb-5 sm:mb-16 sm:pb-6">
+                            <p className="flex items-center gap-3 font-body text-[8px] font-extrabold tracking-[0.2em] text-primary sm:gap-4 sm:text-[10px] sm:tracking-[0.22em]">
+                                <span className="h-px w-7 bg-primary/60 sm:w-10" />
+                                WHAT WE BELIEVE IN
+                            </p>
+                            <span className="hidden font-body text-[9px] font-semibold tracking-[0.18em] text-muted sm:block">
+                                WANDERWAY JOURNAL&nbsp;&nbsp; / &nbsp;&nbsp;03
+                            </span>
+                        </div>
+
+                        <div className="grid items-end gap-8 lg:grid-cols-12 lg:gap-10">
+                            <h2
+                                id="about-philosophy-title"
+                                className="max-w-[800px] font-heading text-[clamp(3.5rem,8vw,7.3rem)] leading-[0.85] tracking-[-0.06em] text-primary lg:col-span-8 sm:text-[clamp(4.5rem,7.6vw,7.3rem)]"
+                            >
+                                <span className="block">The Way We See</span>
+                                <span className="block pl-[10vw] italic text-accent-dark sm:pl-[8vw]">
+                                    the World
+                                </span>
+                            </h2>
+                            <p className="max-w-[430px] font-body text-[13px] leading-7 text-text/75 sm:text-sm sm:leading-8 lg:col-span-4 lg:col-start-9 lg:mb-2">
+                                Travel is more than reaching a destination. It's about curiosity, meaningful experiences, and the stories we collect along the way.
+                            </p>
+                        </div>
+
+                        <div className="mt-14 border-b border-primary/20 sm:mt-20 lg:mt-24">
+                            <article className="group grid grid-cols-12 gap-x-4 gap-y-3 border-t border-primary/20 py-7 transition-colors duration-300 sm:gap-x-6 sm:py-9 lg:gap-x-8 lg:py-11">
+                                <span aria-hidden="true" className="col-span-2 row-span-2 font-heading text-[clamp(3.5rem,7vw,6.5rem)] leading-[0.8] tracking-[-0.07em] text-primary/35 transition-colors duration-300 group-hover:text-primary/70 motion-reduce:transition-none">
+                                    01
+                                </span>
+                                <h3 className="col-span-10 font-heading text-[clamp(2rem,4vw,3.8rem)] leading-[0.95] tracking-[-0.035em] text-text transition-transform duration-300 group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none lg:col-span-4 lg:col-start-3">
+                                    Discover Beyond the Ordinary
+                                </h3>
+                                <p className="col-span-10 col-start-3 max-w-[500px] font-body text-[12px] leading-7 text-muted sm:text-[13px] sm:leading-8 lg:col-span-5 lg:col-start-8 lg:self-center">
+                                    Go beyond familiar places and discover destinations that inspire curiosity. There is always something extraordinary waiting beyond the obvious.
+                                </p>
+                            </article>
+
+                            <article className="group grid grid-cols-12 gap-x-4 gap-y-3 border-t border-primary/20 py-7 transition-colors duration-300 sm:gap-x-6 sm:py-9 lg:gap-x-8 lg:py-11">
+                                <span aria-hidden="true" className="col-span-2 row-span-2 font-heading text-[clamp(3.5rem,7vw,6.5rem)] leading-[0.8] tracking-[-0.07em] text-primary/35 transition-colors duration-300 group-hover:text-primary/70 motion-reduce:transition-none">
+                                    02
+                                </span>
+                                <h3 className="col-span-10 font-heading text-[clamp(2rem,4vw,3.8rem)] leading-[0.95] tracking-[-0.035em] text-text transition-transform duration-300 group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none lg:col-span-4 lg:col-start-3">
+                                    Travel With Intention
+                                </h3>
+                                <p className="col-span-10 col-start-3 max-w-[500px] font-body text-[12px] leading-7 text-muted sm:text-[13px] sm:leading-8 lg:col-span-5 lg:col-start-8 lg:self-center">
+                                    Thoughtful planning makes every journey more meaningful. Discover places and experiences that align with the way you want to travel.
+                                </p>
+                            </article>
+
+                            <article className="group grid grid-cols-12 gap-x-4 gap-y-3 border-t border-primary/20 py-7 transition-colors duration-300 sm:gap-x-6 sm:py-9 lg:gap-x-8 lg:py-11">
+                                <span aria-hidden="true" className="col-span-2 row-span-2 font-heading text-[clamp(3.5rem,7vw,6.5rem)] leading-[0.8] tracking-[-0.07em] text-primary/35 transition-colors duration-300 group-hover:text-primary/70 motion-reduce:transition-none">
+                                    03
+                                </span>
+                                <h3 className="col-span-10 font-heading text-[clamp(2rem,4vw,3.8rem)] leading-[0.95] tracking-[-0.035em] text-text transition-transform duration-300 group-hover:translate-x-1 group-hover:text-primary motion-reduce:transition-none lg:col-span-4 lg:col-start-3">
+                                    Every Journey Matters
+                                </h3>
+                                <p className="col-span-10 col-start-3 max-w-[500px] font-body text-[12px] leading-7 text-muted sm:text-[13px] sm:leading-8 lg:col-span-5 lg:col-start-8 lg:self-center">
+                                    Every destination has a story, and every traveller has a different way of experiencing it. We believe every journey deserves to be meaningful.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
             </main>
 
             <Footer />
