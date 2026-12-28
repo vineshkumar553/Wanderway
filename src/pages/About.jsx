@@ -92,6 +92,100 @@ function About() {
                         </div>
                     </div>
                 </section>
+
+                <section
+                    aria-labelledby="about-story-title"
+                    className="relative isolate overflow-hidden bg-[#101923] py-20 text-[#F1EEE7] sm:py-24 lg:py-32"
+                >
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-32 top-12 -z-10 h-[34rem] w-[34rem] rounded-full border border-primary-light/[0.08] sm:-right-20"
+                    />
+                    <div
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -right-20 top-24 -z-10 h-[26rem] w-[26rem] rounded-full border border-primary-light/[0.06] sm:-right-8"
+                    />
+                    <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute -bottom-24 left-[38%] -z-10 select-none font-heading text-[clamp(18rem,36vw,34rem)] leading-none tracking-[-0.09em] text-white/[0.025]"
+                    >
+                        02
+                    </span>
+
+                    <div className="page-container relative z-10 [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px]">
+                        <div className="mb-12 flex items-center justify-between gap-6 border-b border-white/15 pb-5 sm:mb-16 sm:pb-6">
+                            <p className="flex items-center gap-3 font-body text-[8px] font-extrabold tracking-[0.2em] text-primary-light sm:gap-4 sm:text-[10px] sm:tracking-[0.22em]">
+                                <span className="h-px w-7 bg-primary-light/70 sm:w-10" />
+                                THE STORY BEHIND THE JOURNEY
+                            </p>
+                            <span className="hidden font-body text-[9px] font-semibold tracking-[0.18em] text-white/40 sm:block">
+                                WANDERWAY JOURNAL&nbsp;&nbsp; / &nbsp;&nbsp;02
+                            </span>
+                        </div>
+
+                        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-10">
+                            <div className="lg:col-span-7">
+                                <h2
+                                    id="about-story-title"
+                                    className="font-heading text-[clamp(3.7rem,8vw,7.6rem)] leading-[0.84] tracking-[-0.06em] text-[#F1EEE7] sm:text-[clamp(4.5rem,7.6vw,7.6rem)]"
+                                >
+                                    <span className="block">A World of</span>
+                                    <span className="block">Possibilities,</span>
+                                    <span className="mt-3 block text-[clamp(3.2rem,6.1vw,6.1rem)] italic leading-[0.9] text-primary-light max-[600px]:text-[clamp(2.45rem,9vw,3.2rem)] sm:mt-4">
+                                        One Place to Begin
+                                    </span>
+                                </h2>
+
+                                <div className="mt-10 max-w-[610px] sm:mt-14 lg:mt-16">
+                                    <p className="max-w-[530px] font-body text-[14px] leading-7 text-[#F1EEE7]/85 sm:text-base sm:leading-8">
+                                        WanderWay was created around a simple idea: discovering the world should feel as inspiring as travelling through it.
+                                    </p>
+
+                                    <div className="mt-8 grid gap-6 border-t border-white/15 pt-6 sm:mt-10 sm:grid-cols-[54px_1fr] sm:gap-7 sm:pt-8">
+                                        <span className="font-body text-[9px] font-extrabold tracking-[0.18em] text-primary-light">
+                                            01&nbsp; / &nbsp;02
+                                        </span>
+                                        <div>
+                                            <p className="font-body text-[12px] leading-7 text-white/60 sm:text-[13px] sm:leading-8">
+                                                From finding remarkable destinations to shaping thoughtful travel plans, we bring the early stages of a journey together in one place. Our goal is to make exploring possibilities easier, more enjoyable, and more meaningful.
+                                            </p>
+                                            <p className="mt-7 font-heading text-[clamp(1.8rem,3.2vw,2.8rem)] italic leading-[1.05] text-[#F1EEE7] sm:mt-9">
+                                                Because every great journey begins long before the first step.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <figure className="relative lg:col-span-5 lg:col-start-8 lg:mt-8">
+                                <div className="relative border border-primary-light/25 p-2 sm:p-3">
+                                    <img
+                                        src="/images/destinations/dolomites.jpg"
+                                        alt="Dramatic mountain peaks rising above an alpine landscape in the Dolomites"
+                                        loading="lazy"
+                                        className="aspect-[4/3] w-full object-cover object-center sm:aspect-[4/3] lg:aspect-[0.78]"
+                                    />
+                                    <div
+                                        aria-hidden="true"
+                                        className="pointer-events-none absolute inset-2 bg-gradient-to-t from-[#101923]/75 via-transparent to-[#101923]/10 sm:inset-3"
+                                    />
+                                    <span className="absolute bottom-5 left-5 flex items-center gap-2 font-body text-[8px] font-extrabold tracking-[0.17em] text-[#F1EEE7] sm:bottom-7 sm:left-7 sm:text-[9px]">
+                                        <span className="h-[5px] w-[5px] rounded-full bg-primary-light" />
+                                        DOLOMITES&nbsp; / &nbsp;46° 24′ N
+                                    </span>
+                                    <span
+                                        aria-hidden="true"
+                                        className="absolute -bottom-3 -right-3 h-14 w-14 border-b border-r border-primary-light/55 sm:-bottom-4 sm:-right-4 sm:h-20 sm:w-20"
+                                    />
+                                </div>
+                                <figcaption className="mt-4 flex items-center justify-between gap-4 font-body text-[7px] font-bold tracking-[0.14em] text-white/45 sm:mt-5 sm:text-[8px] sm:tracking-[0.18em]">
+                                    <span>THE WORLD, WAITING TO BE FOUND</span>
+                                    <span className="shrink-0 text-primary-light">02 — 03</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+                </section>
             </main>
 
             <Footer />
