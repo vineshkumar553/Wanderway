@@ -40,6 +40,7 @@ function Navbar({ variant = 'standard' }) {
         { name: 'Explore', href: '/explore', number: '02' },
         { name: 'Plan a Trip', href: '/plan-trip', number: '03' },
         { name: 'About', href: '/about', number: '04' },
+        { name: 'Contact', href: '/contact', number: '05' },
     ]
 
     const logoClasses = 'shrink-0 font-heading text-[35px] leading-none tracking-[-1px] text-primary no-underline max-[600px]:text-[32px]'
