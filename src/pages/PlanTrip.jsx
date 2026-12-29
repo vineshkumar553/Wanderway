@@ -94,7 +94,7 @@ function PlanTrip() {
                         border: 1px solid #315c75;
                         border-radius: 999px;
                         background: #315c75;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                         font: 800 10px/1 'Manrope', sans-serif;
                         letter-spacing: 1.25px;
                         transition: background 180ms ease, transform 180ms ease;
@@ -136,7 +136,7 @@ function PlanTrip() {
                         overflow: hidden;
                         padding: 29px 30px 25px;
                         border: 1px solid rgba(49, 92, 117, 0.3);
-                        background: var(--color-background-secondary);
+                        background: #F5F2EB;
                         color: var(--color-text);
                     }
 
@@ -188,7 +188,7 @@ function PlanTrip() {
                     }
 
                     .plan-route-marker {
-                        fill: #f1eee7;
+                        fill: #FAF8F3;
                         stroke: #315c75;
                         stroke-width: 1.5;
                         vector-effect: non-scaling-stroke;
@@ -338,7 +338,7 @@ function PlanTrip() {
                     .trip-destination {
                         padding-block: 104px 88px;
                         background: #203b4b;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .trip-details {
@@ -380,7 +380,7 @@ function PlanTrip() {
                     .trip-section-description {
                         max-width: 355px;
                         padding-bottom: 5px;
-                        color: rgba(241, 238, 231, 0.72);
+                        color: rgba(250, 248, 243, 0.72);
                         font: 500 13px/1.9 'Manrope', sans-serif;
                     }
 
@@ -398,7 +398,7 @@ function PlanTrip() {
                     .destination-search-label {
                         display: block;
                         margin-bottom: 12px;
-                        color: rgba(241, 238, 231, 0.64);
+                        color: rgba(250, 248, 243, 0.64);
                         font: 800 8px/1.4 'Manrope', sans-serif;
                         letter-spacing: 1.8px;
                     }
@@ -409,14 +409,14 @@ function PlanTrip() {
                         align-items: center;
                         gap: 14px;
                         padding-inline: 19px;
-                        border: 1px solid rgba(241, 238, 231, 0.28);
-                        background: rgba(241, 238, 231, 0.055);
+                        border: 1px solid rgba(250, 248, 243, 0.28);
+                        background: rgba(250, 248, 243, 0.055);
                         transition: border-color 180ms ease, background 180ms ease;
                     }
 
                     .destination-search:focus-within {
-                        border-color: rgba(241, 238, 231, 0.65);
-                        background: rgba(241, 238, 231, 0.08);
+                        border-color: rgba(250, 248, 243, 0.65);
+                        background: rgba(250, 248, 243, 0.08);
                     }
 
                     .destination-search svg {
@@ -432,24 +432,24 @@ function PlanTrip() {
                         border: 0;
                         outline: 0;
                         background: transparent;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                         font: 500 13px/1.5 'Manrope', sans-serif;
                     }
 
                     .destination-search input::placeholder {
-                        color: rgba(241, 238, 231, 0.58);
+                        color: rgba(250, 248, 243, 0.58);
                     }
 
                     .destination-results-label {
                         display: block;
                         padding: 19px 0 8px;
-                        color: rgba(241, 238, 231, 0.52);
+                        color: rgba(250, 248, 243, 0.52);
                         font: 800 8px/1.4 'Manrope', sans-serif;
                         letter-spacing: 1.6px;
                     }
 
                     .destination-results {
-                        border-top: 1px solid rgba(241, 238, 231, 0.2);
+                        border-top: 1px solid rgba(250, 248, 243, 0.2);
                     }
 
                     .destination-option {
@@ -461,16 +461,16 @@ function PlanTrip() {
                         gap: 16px;
                         padding: 8px 13px;
                         border: 0;
-                        border-bottom: 1px solid rgba(241, 238, 231, 0.16);
+                        border-bottom: 1px solid rgba(250, 248, 243, 0.16);
                         background: transparent;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                         text-align: left;
                         transition: background 180ms ease, border-color 180ms ease;
                     }
 
                     .destination-option:hover,
                     .destination-option[aria-pressed="true"] {
-                        background: rgba(241, 238, 231, 0.07);
+                        background: rgba(250, 248, 243, 0.07);
                     }
 
                     .destination-option-copy {
@@ -486,7 +486,7 @@ function PlanTrip() {
                     }
 
                     .destination-option-country {
-                        color: rgba(241, 238, 231, 0.58);
+                        color: rgba(250, 248, 243, 0.58);
                         font: 500 10px/1.5 'Manrope', sans-serif;
                     }
 
@@ -496,7 +496,7 @@ function PlanTrip() {
                         height: 22px;
                         flex: 0 0 auto;
                         place-items: center;
-                        border: 1px solid rgba(241, 238, 231, 0.38);
+                        border: 1px solid rgba(250, 248, 243, 0.38);
                         border-radius: 50%;
                         color: #203b4b;
                         font: 700 12px/1 'Manrope', sans-serif;
@@ -513,8 +513,8 @@ function PlanTrip() {
                         flex-direction: column;
                         justify-content: space-between;
                         padding: 30px 32px 26px;
-                        border: 1px solid rgba(241, 238, 231, 0.25);
-                        background: rgba(241, 238, 231, 0.045);
+                        border: 1px solid rgba(250, 248, 243, 0.25);
+                        background: rgba(250, 248, 243, 0.045);
                     }
 
                     .destination-preview-top {
@@ -522,7 +522,7 @@ function PlanTrip() {
                         align-items: center;
                         justify-content: space-between;
                         gap: 16px;
-                        color: rgba(241, 238, 231, 0.62);
+                        color: rgba(250, 248, 243, 0.62);
                         font: 800 8px/1.5 'Manrope', sans-serif;
                         letter-spacing: 1.7px;
                     }
@@ -551,7 +551,7 @@ function PlanTrip() {
 
                     .destination-preview-country {
                         margin-top: 12px;
-                        color: rgba(241, 238, 231, 0.7);
+                        color: rgba(250, 248, 243, 0.7);
                         font: 700 9px/1.5 'Manrope', sans-serif;
                         letter-spacing: 1.9px;
                         text-transform: uppercase;
@@ -564,11 +564,11 @@ function PlanTrip() {
                         gap: 16px;
                         margin-top: 52px;
                         padding-top: 16px;
-                        border-top: 1px solid rgba(241, 238, 231, 0.23);
+                        border-top: 1px solid rgba(250, 248, 243, 0.23);
                     }
 
                     .destination-preview-note {
-                        color: rgba(241, 238, 231, 0.62);
+                        color: rgba(250, 248, 243, 0.62);
                         font: 700 8px/1.5 'Manrope', sans-serif;
                         letter-spacing: 1.15px;
                     }
@@ -577,10 +577,10 @@ function PlanTrip() {
                         flex: 0 0 auto;
                         border: 0;
                         background: transparent;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                         font: 700 9px/1.5 'Manrope', sans-serif;
                         text-decoration: underline;
-                        text-decoration-color: rgba(241, 238, 231, 0.45);
+                        text-decoration-color: rgba(250, 248, 243, 0.45);
                         text-underline-offset: 4px;
                         cursor: pointer;
                     }
@@ -592,7 +592,7 @@ function PlanTrip() {
                         gap: 20px;
                         margin-top: 36px;
                         padding-top: 22px;
-                        border-top: 1px solid rgba(241, 238, 231, 0.22);
+                        border-top: 1px solid rgba(250, 248, 243, 0.22);
                     }
 
                     .planner-button {
@@ -619,12 +619,12 @@ function PlanTrip() {
                     }
 
                     .planner-button-light:hover {
-                        background: #ffffff;
+                        background: var(--color-background-secondary);
                     }
 
                     .planner-button-dark {
                         background: #315c75;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .planner-button-dark:hover {
@@ -687,7 +687,7 @@ function PlanTrip() {
                         justify-content: center;
                         padding: 8px 10px;
                         border: 1px solid var(--color-border);
-                        background: rgba(255, 255, 255, 0.34);
+                        background: rgba(250, 248, 243, 0.34);
                         color: #3e4d54;
                         font: 600 10px/1.35 'Manrope', sans-serif;
                         text-align: center;
@@ -696,14 +696,14 @@ function PlanTrip() {
 
                     .trip-option:hover {
                         border-color: rgba(49, 92, 117, 0.58);
-                        background: rgba(255, 255, 255, 0.72);
+                        background: rgba(250, 248, 243, 0.72);
                     }
 
                     .trip-option.is-selected,
                     .trip-option[aria-pressed="true"] {
                         border-color: #315c75;
                         background: #315c75;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .trip-option:focus-visible,
@@ -847,7 +847,7 @@ function PlanTrip() {
                     .travel-preferences {
                         padding-block: 100px 84px;
                         background: #192f3a;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .travel-preferences-intro {
@@ -882,8 +882,8 @@ function PlanTrip() {
                         max-width: 355px;
                         margin-bottom: 4px;
                         padding-left: 23px;
-                        border-left: 1px solid rgba(241, 238, 231, 0.24);
-                        color: rgba(241, 238, 231, 0.68);
+                        border-left: 1px solid rgba(250, 248, 243, 0.24);
+                        color: rgba(250, 248, 243, 0.68);
                         font: 500 12px/1.95 'Manrope', sans-serif;
                     }
 
@@ -899,17 +899,17 @@ function PlanTrip() {
                         flex-direction: column;
                         align-items: stretch;
                         padding: 24px 26px 22px;
-                        border: 1px solid rgba(241, 238, 231, 0.19);
-                        background: rgba(241, 238, 231, 0.035);
-                        color: #f1eee7;
+                        border: 1px solid rgba(250, 248, 243, 0.19);
+                        background: rgba(250, 248, 243, 0.035);
+                        color: #FAF8F3;
                         text-align: left;
                         transition: transform 180ms ease, border-color 180ms ease, background 180ms ease, color 180ms ease;
                     }
 
                     .travel-style-card:hover {
                         transform: translateY(-2px);
-                        border-color: rgba(241, 238, 231, 0.44);
-                        background: rgba(241, 238, 231, 0.075);
+                        border-color: rgba(250, 248, 243, 0.44);
+                        background: rgba(250, 248, 243, 0.075);
                     }
 
                     .travel-style-card-top {
@@ -919,7 +919,7 @@ function PlanTrip() {
                     }
 
                     .travel-style-number {
-                        color: rgba(241, 238, 231, 0.55);
+                        color: rgba(250, 248, 243, 0.55);
                         font: 700 9px/1.4 'Manrope', sans-serif;
                         letter-spacing: 1.6px;
                     }
@@ -929,7 +929,7 @@ function PlanTrip() {
                         width: 20px;
                         height: 20px;
                         place-items: center;
-                        border: 1px solid rgba(241, 238, 231, 0.44);
+                        border: 1px solid rgba(250, 248, 243, 0.44);
                         border-radius: 50%;
                         transition: border-color 180ms ease, background 180ms ease;
                     }
@@ -954,7 +954,7 @@ function PlanTrip() {
                         display: block;
                         max-width: 455px;
                         margin-top: 10px;
-                        color: rgba(241, 238, 231, 0.68);
+                        color: rgba(250, 248, 243, 0.68);
                         font: 500 11px/1.75 'Manrope', sans-serif;
                     }
 
@@ -993,17 +993,17 @@ function PlanTrip() {
 
                     .travel-preferences-actions {
                         margin-top: 31px;
-                        border-color: rgba(241, 238, 231, 0.22);
+                        border-color: rgba(250, 248, 243, 0.22);
                     }
 
                     .travel-preferences-back {
-                        border-color: rgba(241, 238, 231, 0.34);
+                        border-color: rgba(250, 248, 243, 0.34);
                         background: transparent;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .travel-preferences-back:hover {
-                        background: rgba(241, 238, 231, 0.07);
+                        background: rgba(250, 248, 243, 0.07);
                     }
 
                     @media (max-width: 900px) {
@@ -1235,7 +1235,7 @@ function PlanTrip() {
                         min-height: 54px;
                         padding-inline: 25px;
                         background: #315c75;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .trip-review-generate:hover {
@@ -1251,7 +1251,7 @@ function PlanTrip() {
                     .suggested-itinerary {
                         padding-block: 106px 112px;
                         background: #203b4b;
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .itinerary-intro {
@@ -1274,8 +1274,8 @@ function PlanTrip() {
                         max-width: 355px;
                         margin-bottom: 4px;
                         padding-left: 22px;
-                        border-left: 1px solid rgba(241, 238, 231, 0.28);
-                        color: rgba(241, 238, 231, 0.68);
+                        border-left: 1px solid rgba(250, 248, 243, 0.28);
+                        color: rgba(250, 248, 243, 0.68);
                     }
 
                     .itinerary-route {
@@ -1285,14 +1285,14 @@ function PlanTrip() {
                         gap: 18px;
                         margin-bottom: 22px;
                         padding-bottom: 15px;
-                        border-bottom: 1px solid rgba(241, 238, 231, 0.22);
-                        color: rgba(241, 238, 231, 0.67);
+                        border-bottom: 1px solid rgba(250, 248, 243, 0.22);
+                        color: rgba(250, 248, 243, 0.67);
                         font: 800 8px/1.5 'Manrope', sans-serif;
                         letter-spacing: 1.7px;
                     }
 
                     .itinerary-route strong {
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .itinerary-day {
@@ -1301,7 +1301,7 @@ function PlanTrip() {
                         grid-template-columns: 122px minmax(0, 1fr);
                         gap: 0 34px;
                         padding: 27px 0 30px;
-                        border-bottom: 1px solid rgba(241, 238, 231, 0.2);
+                        border-bottom: 1px solid rgba(250, 248, 243, 0.2);
                     }
 
                     .itinerary-day-index {
@@ -1320,7 +1320,7 @@ function PlanTrip() {
                         bottom: -58px;
                         left: 18px;
                         width: 1px;
-                        background: rgba(241, 238, 231, 0.23);
+                        background: rgba(250, 248, 243, 0.23);
                         content: "";
                     }
 
@@ -1340,7 +1340,7 @@ function PlanTrip() {
                     .itinerary-day-description {
                         max-width: 690px;
                         margin-top: 8px;
-                        color: rgba(241, 238, 231, 0.67);
+                        color: rgba(250, 248, 243, 0.67);
                         font: 500 11px/1.8 'Manrope', sans-serif;
                     }
 
@@ -1354,7 +1354,7 @@ function PlanTrip() {
                     .itinerary-activity {
                         min-width: 0;
                         padding-top: 10px;
-                        border-top: 1px solid rgba(241, 238, 231, 0.24);
+                        border-top: 1px solid rgba(250, 248, 243, 0.24);
                     }
 
                     .itinerary-activity-time {
@@ -1367,19 +1367,19 @@ function PlanTrip() {
                     }
 
                     .itinerary-activity-name {
-                        color: #f1eee7;
+                        color: #FAF8F3;
                         font: 500 10px/1.65 'Manrope', sans-serif;
                     }
 
                     .itinerary-day-featured {
                         margin-inline: -20px;
                         padding-inline: 20px;
-                        border: 1px solid rgba(241, 238, 231, 0.26);
-                        background: rgba(241, 238, 231, 0.055);
+                        border: 1px solid rgba(250, 248, 243, 0.26);
+                        background: rgba(250, 248, 243, 0.055);
                     }
 
                     .itinerary-day-featured .itinerary-day-index {
-                        color: #f1eee7;
+                        color: #FAF8F3;
                     }
 
                     .itinerary-day-featured .itinerary-day-index::before {
@@ -1713,7 +1713,7 @@ function PlanTrip() {
                         width: 36px;
                         height: 36px;
                         place-items: center;
-                        border: 1px solid rgba(241, 238, 231, 0.55);
+                        border: 1px solid rgba(250, 248, 243, 0.55);
                         border-radius: 50%;
                         font: 500 17px/1 'Manrope', sans-serif;
                         transition: transform 180ms ease, border-color 180ms ease;
@@ -1721,7 +1721,7 @@ function PlanTrip() {
 
                     .trip-epilogue-link:hover .trip-epilogue-arrow {
                         transform: translate(2px, -2px);
-                        border-color: rgba(241, 238, 231, 0.75);
+                        border-color: rgba(250, 248, 243, 0.75);
                     }
 
                     .trip-epilogue-footline {
@@ -1825,7 +1825,7 @@ function PlanTrip() {
                             <h1 className="plan-title" id="plan-title">
                                 <span>Every Journey</span>
                                 <span>Begins With</span>
-                                <span className="plan-title-last">a Dream.</span>
+                                <span className="plan-title-last">a Dream</span>
                             </h1>
                             <p className="plan-description">
                                 Your next adventure deserves more than an ordinary plan. Discover your possibilities, shape your experiences, and create a journey that is uniquely yours.

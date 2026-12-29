@@ -89,6 +89,173 @@ function Contact() {
             </div>
           </div>
         </section>
+
+        <section
+          aria-labelledby="contact-section-title"
+          className="relative overflow-hidden bg-background-secondary py-20 text-text sm:py-24 lg:py-28"
+        >
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-36 top-16 h-72 w-72 rounded-full border border-primary/[0.06] sm:-right-24 sm:h-96 sm:w-96"
+          />
+
+          <div className="page-container relative z-10 [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px]">
+            <div className="mb-12 flex items-center justify-between gap-6 border-b border-border pb-5 sm:mb-14 sm:pb-6">
+              <p className="flex items-center gap-3 font-body text-[8px] font-extrabold tracking-[0.2em] text-primary sm:gap-4 sm:text-[10px] sm:tracking-[0.22em]">
+                <span aria-hidden="true" className="h-px w-7 bg-primary/50 sm:w-10" />
+                WE'D LOVE TO HEAR FROM YOU
+              </p>
+              <span className="hidden font-body text-[9px] font-semibold tracking-[0.18em] text-muted sm:block">
+                WANDERWAY JOURNAL&nbsp;&nbsp; / &nbsp;&nbsp;04
+              </span>
+            </div>
+
+            <div className="grid gap-14 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] md:gap-10 lg:gap-16">
+              <div>
+                <h2
+                  id="contact-section-title"
+                  className="font-heading text-[clamp(3.2rem,5.5vw,5.4rem)] leading-[0.9] tracking-[-0.055em] text-primary"
+                >
+                  Get in Touch
+                </h2>
+                <p className="mt-5 max-w-[470px] font-body text-[13px] leading-7 text-text/75 sm:mt-6 sm:text-sm sm:leading-8">
+                  Whether you have a question, an idea, or simply want to say hello, we're always open to hearing from you.
+                </p>
+
+                <div className="mt-10 border-t border-border pt-6 sm:mt-14 sm:pt-8">
+                  <div className="flex items-start gap-4 sm:gap-5">
+                    <span
+                      aria-hidden="true"
+                      className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-primary/25 text-primary"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5">
+                        <circle cx="12" cy="12" r="8.25" stroke="currentColor" strokeWidth="1.2" />
+                        <path d="m14.7 9.3-1.6 3.8-3.8 1.6 1.6-3.8 3.8-1.6Z" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round" />
+                        <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+                      </svg>
+                    </span>
+                    <div className="min-w-0">
+                      <p className="mb-3 font-body text-[8px] font-extrabold tracking-[0.2em] text-primary sm:text-[9px] sm:tracking-[0.22em]">
+                        LET'S START A CONVERSATION
+                      </p>
+                      <h3 className="max-w-[15ch] font-heading text-[clamp(2.2rem,3.4vw,3.2rem)] leading-[0.96] tracking-[-0.035em] text-text">
+                        Your Next Conversation Starts Here
+                      </h3>
+                      <p className="mt-4 max-w-[430px] font-body text-[12px] leading-7 text-text/70 sm:text-[13px] sm:leading-8">
+                        Questions, feedback, or suggestions — whatever is on your mind, we'd be glad to hear it and help you find your next step.
+                      </p>
+                    </div>
+                  </div>
+                  <div className="ml-14 mt-7 flex items-center gap-3 sm:ml-[60px]">
+                    <span aria-hidden="true" className="h-px w-8 bg-primary/45" />
+                    <span className="font-body text-[7px] font-bold tracking-[0.16em] text-muted sm:text-[8px] sm:tracking-[0.2em]">
+                      A NOTE IN THE MARGIN
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="md:pt-1 lg:pt-2">
+                <form
+                  onSubmit={(event) => event.preventDefault()}
+                  className="border-t border-primary/30 pt-6 sm:pt-8"
+                >
+                  <div className="mb-7 flex items-center justify-between gap-4 sm:mb-8">
+                    <p className="font-body text-[8px] font-extrabold tracking-[0.2em] text-primary sm:text-[9px] sm:tracking-[0.22em]">
+                      SEND A NOTE
+                    </p>
+                    <span className="font-body text-[8px] font-bold tracking-[0.16em] text-muted sm:text-[9px] sm:tracking-[0.18em]">
+                      01&nbsp; — &nbsp;04
+                    </span>
+                  </div>
+
+                  <div className="grid gap-x-5 gap-y-6 sm:grid-cols-2 sm:gap-y-7">
+                    <div className="min-w-0">
+                      <label
+                        htmlFor="contact-full-name"
+                        className="mb-2.5 block font-body text-[9px] font-bold tracking-[0.08em] text-text"
+                      >
+                        Full Name
+                      </label>
+                      <input
+                        id="contact-full-name"
+                        name="fullName"
+                        type="text"
+                        autoComplete="name"
+                        required
+                        className="min-h-[54px] w-full border border-border bg-background px-4 font-body text-[13px] text-text outline-none transition-colors duration-200 hover:border-primary/45 focus:border-primary focus:ring-2 focus:ring-primary/15"
+                      />
+                    </div>
+
+                    <div className="min-w-0">
+                      <label
+                        htmlFor="contact-email"
+                        className="mb-2.5 block font-body text-[9px] font-bold tracking-[0.08em] text-text"
+                      >
+                        Email Address
+                      </label>
+                      <input
+                        id="contact-email"
+                        name="email"
+                        type="email"
+                        autoComplete="email"
+                        required
+                        className="min-h-[54px] w-full border border-border bg-background px-4 font-body text-[13px] text-text outline-none transition-colors duration-200 hover:border-primary/45 focus:border-primary focus:ring-2 focus:ring-primary/15"
+                      />
+                    </div>
+
+                    <div className="min-w-0 sm:col-span-2">
+                      <label
+                        htmlFor="contact-subject"
+                        className="mb-2.5 block font-body text-[9px] font-bold tracking-[0.08em] text-text"
+                      >
+                        Subject
+                      </label>
+                      <input
+                        id="contact-subject"
+                        name="subject"
+                        type="text"
+                        required
+                        className="min-h-[54px] w-full border border-border bg-background px-4 font-body text-[13px] text-text outline-none transition-colors duration-200 hover:border-primary/45 focus:border-primary focus:ring-2 focus:ring-primary/15"
+                      />
+                    </div>
+
+                    <div className="min-w-0 sm:col-span-2">
+                      <label
+                        htmlFor="contact-message"
+                        className="mb-2.5 block font-body text-[9px] font-bold tracking-[0.08em] text-text"
+                      >
+                        Message
+                      </label>
+                      <textarea
+                        id="contact-message"
+                        name="message"
+                        rows="6"
+                        required
+                        className="min-h-[168px] w-full resize-y border border-border bg-background px-4 py-3 font-body text-[13px] leading-6 text-text outline-none transition-colors duration-200 hover:border-primary/45 focus:border-primary focus:ring-2 focus:ring-primary/15"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="mt-7 flex flex-wrap items-center justify-between gap-5 border-t border-border pt-6 sm:mt-8 sm:pt-7">
+                    <span className="font-body text-[8px] font-semibold tracking-[0.12em] text-muted sm:text-[9px] sm:tracking-[0.16em]">
+                      YOUR WORDS ARE WELCOME HERE
+                    </span>
+                    <button
+                      type="submit"
+                      className="group inline-flex min-h-[52px] items-center justify-center gap-5 border border-primary bg-primary px-6 font-body text-[9px] font-extrabold tracking-[0.13em] text-background transition-all duration-300 hover:-translate-y-0.5 hover:border-accent-dark hover:bg-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary motion-reduce:transition-none sm:min-h-[54px] sm:px-7 sm:text-[10px]"
+                    >
+                      Send Message
+                      <span className="text-base transition-transform duration-300 group-hover:translate-x-1 motion-reduce:transition-none">
+                        →
+                      </span>
+                    </button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
       <Footer />
     </>
