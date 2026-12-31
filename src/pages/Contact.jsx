@@ -259,73 +259,165 @@ function Contact() {
 
         <section
           aria-labelledby="other-ways-title"
-          className="bg-[#203B4B] pb-20 text-background sm:pb-24 lg:pb-28"
+          className="bg-[#263F4D] py-20 text-background sm:py-24 lg:py-28"
         >
           <div className="page-container [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px]">
-            <div className="border-t border-background/20 pt-10 sm:pt-12">
-              <p className="mb-5 flex items-center gap-3 font-body text-[8px] font-extrabold tracking-[0.2em] text-primary-light sm:mb-6 sm:text-[9px] sm:tracking-[0.22em]">
-                <span aria-hidden="true" className="h-px w-7 bg-primary-light/60 sm:w-10" />
+            <div className="border-t border-background/20 pt-9 sm:pt-11 lg:pt-12">
+              <p className="mb-6 flex items-center gap-3 font-body text-[8px] font-extrabold tracking-[0.2em] text-primary-light sm:mb-8 sm:gap-4 sm:text-[9px] sm:tracking-[0.24em]">
+                <span aria-hidden="true" className="h-px w-7 bg-primary-light/65 sm:w-10" />
                 HERE'S HOW WE CAN CONNECT
               </p>
 
-              <div className="grid gap-5 sm:gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(280px,0.75fr)] lg:items-end lg:gap-12">
+              <div className="grid gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(280px,0.75fr)] lg:items-end lg:gap-16">
                 <h2
                   id="other-ways-title"
-                  className="font-heading text-[clamp(3rem,6.2vw,6rem)] leading-[0.88] tracking-[-0.06em] text-background"
+                  className="max-w-[850px] font-heading text-[clamp(3.5rem,7.4vw,7.2rem)] leading-[0.84] tracking-[-0.065em] text-background"
                 >
                   More Ways to Reach Us
                 </h2>
-                <p className="max-w-[470px] font-body text-[12px] leading-7 text-background/75 sm:text-[13px] sm:leading-8 lg:pb-1">
+                <p className="max-w-[440px] font-body text-[12px] leading-7 text-background/75 sm:text-[13px] sm:leading-8 lg:pb-2">
                   Every conversation starts somewhere. Whether you have a question, an idea, or feedback to share, there's always a way to connect with us.
                 </p>
               </div>
             </div>
 
-            <div className="mt-12 grid border-b border-background/20 sm:mt-14 lg:mt-16 lg:grid-cols-3">
-              <article className="grid grid-cols-[64px_minmax(0,1fr)] gap-x-4 gap-y-4 border-t border-background/20 py-7 sm:grid-cols-[84px_minmax(0,1fr)] sm:gap-x-6 sm:py-9 lg:grid-cols-1 lg:gap-y-8 lg:border-r lg:border-t-0 lg:py-2 lg:pr-8">
+            <div className="mt-12 grid border-y border-background/20 sm:mt-14 lg:mt-16 lg:grid-cols-3">
+              <article className="grid grid-cols-[minmax(0,1fr)] border-t border-background/15 py-7 first:border-t-0 sm:py-9 lg:min-h-[290px] lg:content-start lg:gap-y-0 lg:border-r lg:border-t-0 lg:py-5 lg:pr-9">
                 <span
                   aria-hidden="true"
-                  className="row-span-2 font-heading text-[clamp(3.5rem,7vw,6rem)] leading-[0.78] tracking-[-0.07em] text-primary-light/60"
+                  className="mb-7 block font-heading text-[clamp(4.5rem,8vw,7rem)] leading-[0.72] tracking-[-0.075em] text-primary-light/55 sm:mb-8 lg:mb-10"
                 >
                   01
                 </span>
-                <h3 className="font-heading text-[clamp(2rem,3vw,2.8rem)] leading-[0.95] tracking-[-0.035em] text-background">
-                  General Inquiries
+                <h3 className="font-body text-[9px] font-extrabold tracking-[0.19em] text-background sm:text-[10px] sm:tracking-[0.21em]">
+                  GENERAL INQUIRIES
                 </h3>
-                <p className="col-start-2 max-w-[360px] font-body text-[12px] leading-7 text-background/70 sm:text-[13px] sm:leading-8 lg:col-start-1">
+                <p className="mt-4 max-w-[350px] font-body text-[12px] leading-7 text-background/70 sm:mt-5 sm:text-[13px] sm:leading-8">
                   Have questions about WanderWay or want to learn more about what we offer? We're always open to hearing from you.
                 </p>
               </article>
 
-              <article className="grid grid-cols-[64px_minmax(0,1fr)] gap-x-4 gap-y-4 border-t border-background/20 py-7 sm:grid-cols-[84px_minmax(0,1fr)] sm:gap-x-6 sm:py-9 lg:grid-cols-1 lg:gap-y-8 lg:border-r lg:px-8 lg:py-2">
+              <article className="grid grid-cols-[minmax(0,1fr)] border-t border-background/15 py-7 sm:py-9 lg:min-h-[290px] lg:content-start lg:gap-y-0 lg:border-r lg:border-t-0 lg:px-9 lg:py-5">
                 <span
                   aria-hidden="true"
-                  className="row-span-2 font-heading text-[clamp(3.5rem,7vw,6rem)] leading-[0.78] tracking-[-0.07em] text-primary-light/60"
+                  className="mb-7 block font-heading text-[clamp(4.5rem,8vw,7rem)] leading-[0.72] tracking-[-0.075em] text-primary-light/55 sm:mb-8 lg:mb-10"
                 >
                   02
                 </span>
-                <h3 className="font-heading text-[clamp(2rem,3vw,2.8rem)] leading-[0.95] tracking-[-0.035em] text-background">
-                  Travel Questions
+                <h3 className="font-body text-[9px] font-extrabold tracking-[0.19em] text-background sm:text-[10px] sm:tracking-[0.21em]">
+                  TRAVEL QUESTIONS
                 </h3>
-                <p className="col-start-2 max-w-[360px] font-body text-[12px] leading-7 text-background/70 sm:text-[13px] sm:leading-8 lg:col-start-1">
+                <p className="mt-4 max-w-[350px] font-body text-[12px] leading-7 text-background/70 sm:mt-5 sm:text-[13px] sm:leading-8">
                   Curious about destinations, exploring new places, or planning your next journey? We'd love to hear what's on your mind.
                 </p>
               </article>
 
-              <article className="grid grid-cols-[64px_minmax(0,1fr)] gap-x-4 gap-y-4 border-t border-background/20 py-7 sm:grid-cols-[84px_minmax(0,1fr)] sm:gap-x-6 sm:py-9 lg:grid-cols-1 lg:gap-y-8 lg:py-2 lg:pl-8">
+              <article className="grid grid-cols-[minmax(0,1fr)] border-t border-background/15 py-7 sm:py-9 lg:min-h-[290px] lg:content-start lg:gap-y-0 lg:border-r-0 lg:border-t-0 lg:py-5 lg:pl-9">
                 <span
                   aria-hidden="true"
-                  className="row-span-2 font-heading text-[clamp(3.5rem,7vw,6rem)] leading-[0.78] tracking-[-0.07em] text-primary-light/60"
+                  className="mb-7 block font-heading text-[clamp(4.5rem,8vw,7rem)] leading-[0.72] tracking-[-0.075em] text-primary-light/55 sm:mb-8 lg:mb-10"
                 >
                   03
                 </span>
-                <h3 className="font-heading text-[clamp(2rem,3vw,2.8rem)] leading-[0.95] tracking-[-0.035em] text-background">
-                  Feedback &amp; Ideas
+                <h3 className="font-body text-[9px] font-extrabold tracking-[0.19em] text-background sm:text-[10px] sm:tracking-[0.21em]">
+                  FEEDBACK &amp; IDEAS
                 </h3>
-                <p className="col-start-2 max-w-[360px] font-body text-[12px] leading-7 text-background/70 sm:text-[13px] sm:leading-8 lg:col-start-1">
+                <p className="mt-4 max-w-[350px] font-body text-[12px] leading-7 text-background/70 sm:mt-5 sm:text-[13px] sm:leading-8">
                   Have a suggestion, an idea, or something you'd like to see on WanderWay? Your feedback helps us grow.
                 </p>
               </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          aria-labelledby="contact-faq-title"
+          className="bg-background py-20 text-text sm:py-24 lg:py-28"
+        >
+          <div className="page-container [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px]">
+            <div className="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
+              <div>
+                <p className="mb-5 flex items-center gap-3 font-body text-[8px] font-extrabold tracking-[0.2em] text-primary sm:mb-6 sm:text-[9px] sm:tracking-[0.22em]">
+                  <span aria-hidden="true" className="h-px w-7 bg-primary/50 sm:w-10" />
+                  FREQUENTLY ASKED QUESTIONS
+                </p>
+                <h2
+                  id="contact-faq-title"
+                  className="max-w-[620px] font-heading text-[clamp(3rem,6.1vw,5.8rem)] leading-[0.9] tracking-[-0.06em] text-primary"
+                >
+                  A Few Things You Might Be Wondering
+                </h2>
+                <p className="mt-5 max-w-[440px] font-body text-[12px] leading-7 text-text/75 sm:mt-6 sm:text-[13px] sm:leading-8">
+                  Here are some answers to common questions about WanderWay and how you can make the most of your experience.
+                </p>
+              </div>
+
+              <div className="border-b border-border lg:pt-1">
+                <details className="group border-t border-border">
+                  <summary className="flex min-h-[72px] cursor-pointer list-none items-center justify-between gap-6 py-5 font-heading text-[clamp(1.35rem,2.1vw,1.75rem)] leading-tight tracking-[-0.02em] text-text outline-none transition-colors duration-200 hover:text-primary focus-visible:text-primary [&::-webkit-details-marker]:hidden sm:min-h-[78px] sm:py-6">
+                    <span>What is WanderWay?</span>
+                    <span aria-hidden="true" className="relative h-4 w-4 shrink-0 text-primary">
+                      <span className="absolute left-0 top-1/2 h-px w-4 -translate-y-1/2 bg-current" />
+                      <span className="absolute left-1/2 top-0 h-4 w-px -translate-x-1/2 bg-current transition-transform duration-200 group-open:rotate-90 motion-reduce:transition-none" />
+                    </span>
+                  </summary>
+                  <p className="max-w-[600px] pb-6 pr-8 font-body text-[12px] leading-7 text-muted sm:pb-7 sm:text-[13px] sm:leading-8">
+                    WanderWay is a travel discovery and planning platform designed to help people explore remarkable destinations and find inspiration for their next journey.
+                  </p>
+                </details>
+
+                <details className="group border-t border-border">
+                  <summary className="flex min-h-[72px] cursor-pointer list-none items-center justify-between gap-6 py-5 font-heading text-[clamp(1.35rem,2.1vw,1.75rem)] leading-tight tracking-[-0.02em] text-text outline-none transition-colors duration-200 hover:text-primary focus-visible:text-primary [&::-webkit-details-marker]:hidden sm:min-h-[78px] sm:py-6">
+                    <span>Can I use WanderWay to plan my trip?</span>
+                    <span aria-hidden="true" className="relative h-4 w-4 shrink-0 text-primary">
+                      <span className="absolute left-0 top-1/2 h-px w-4 -translate-y-1/2 bg-current" />
+                      <span className="absolute left-1/2 top-0 h-4 w-px -translate-x-1/2 bg-current transition-transform duration-200 group-open:rotate-90 motion-reduce:transition-none" />
+                    </span>
+                  </summary>
+                  <p className="max-w-[600px] pb-6 pr-8 font-body text-[12px] leading-7 text-muted sm:pb-7 sm:text-[13px] sm:leading-8">
+                    Yes. WanderWay includes a trip planning experience where you can choose a destination, provide your travel details, and explore a suggested itinerary.
+                  </p>
+                </details>
+
+                <details className="group border-t border-border">
+                  <summary className="flex min-h-[72px] cursor-pointer list-none items-center justify-between gap-6 py-5 font-heading text-[clamp(1.35rem,2.1vw,1.75rem)] leading-tight tracking-[-0.02em] text-text outline-none transition-colors duration-200 hover:text-primary focus-visible:text-primary [&::-webkit-details-marker]:hidden sm:min-h-[78px] sm:py-6">
+                    <span>Are the suggested itineraries customizable?</span>
+                    <span aria-hidden="true" className="relative h-4 w-4 shrink-0 text-primary">
+                      <span className="absolute left-0 top-1/2 h-px w-4 -translate-y-1/2 bg-current" />
+                      <span className="absolute left-1/2 top-0 h-4 w-px -translate-x-1/2 bg-current transition-transform duration-200 group-open:rotate-90 motion-reduce:transition-none" />
+                    </span>
+                  </summary>
+                  <p className="max-w-[600px] pb-6 pr-8 font-body text-[12px] leading-7 text-muted sm:pb-7 sm:text-[13px] sm:leading-8">
+                    The planner currently provides a starting point for exploring your journey. You can use the suggested itinerary as inspiration and adjust your plans according to your preferences.
+                  </p>
+                </details>
+
+                <details className="group border-t border-border">
+                  <summary className="flex min-h-[72px] cursor-pointer list-none items-center justify-between gap-6 py-5 font-heading text-[clamp(1.35rem,2.1vw,1.75rem)] leading-tight tracking-[-0.02em] text-text outline-none transition-colors duration-200 hover:text-primary focus-visible:text-primary [&::-webkit-details-marker]:hidden sm:min-h-[78px] sm:py-6">
+                    <span>Does WanderWay offer hotel or flight bookings?</span>
+                    <span aria-hidden="true" className="relative h-4 w-4 shrink-0 text-primary">
+                      <span className="absolute left-0 top-1/2 h-px w-4 -translate-y-1/2 bg-current" />
+                      <span className="absolute left-1/2 top-0 h-4 w-px -translate-x-1/2 bg-current transition-transform duration-200 group-open:rotate-90 motion-reduce:transition-none" />
+                    </span>
+                  </summary>
+                  <p className="max-w-[600px] pb-6 pr-8 font-body text-[12px] leading-7 text-muted sm:pb-7 sm:text-[13px] sm:leading-8">
+                    No. WanderWay currently focuses on destination discovery and trip planning. It does not provide direct hotel or flight bookings.
+                  </p>
+                </details>
+
+                <details className="group border-t border-border">
+                  <summary className="flex min-h-[72px] cursor-pointer list-none items-center justify-between gap-6 py-5 font-heading text-[clamp(1.35rem,2.1vw,1.75rem)] leading-tight tracking-[-0.02em] text-text outline-none transition-colors duration-200 hover:text-primary focus-visible:text-primary [&::-webkit-details-marker]:hidden sm:min-h-[78px] sm:py-6">
+                    <span>How can I share feedback or suggestions?</span>
+                    <span aria-hidden="true" className="relative h-4 w-4 shrink-0 text-primary">
+                      <span className="absolute left-0 top-1/2 h-px w-4 -translate-y-1/2 bg-current" />
+                      <span className="absolute left-1/2 top-0 h-4 w-px -translate-x-1/2 bg-current transition-transform duration-200 group-open:rotate-90 motion-reduce:transition-none" />
+                    </span>
+                  </summary>
+                  <p className="max-w-[600px] pb-6 pr-8 font-body text-[12px] leading-7 text-muted sm:pb-7 sm:text-[13px] sm:leading-8">
+                    You can use the contact form above to share your questions, feedback, or ideas with us.
+                  </p>
+                </details>
+              </div>
             </div>
           </div>
         </section>
