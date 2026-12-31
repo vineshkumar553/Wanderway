@@ -256,6 +256,79 @@ function Contact() {
             </div>
           </div>
         </section>
+
+        <section
+          aria-labelledby="other-ways-title"
+          className="bg-[#203B4B] pb-20 text-background sm:pb-24 lg:pb-28"
+        >
+          <div className="page-container [--container-width:1320px] [--page-gutter:60px] max-[1023px]:[--page-gutter:35px] max-[600px]:[--page-gutter:21px]">
+            <div className="border-t border-background/20 pt-10 sm:pt-12">
+              <p className="mb-5 flex items-center gap-3 font-body text-[8px] font-extrabold tracking-[0.2em] text-primary-light sm:mb-6 sm:text-[9px] sm:tracking-[0.22em]">
+                <span aria-hidden="true" className="h-px w-7 bg-primary-light/60 sm:w-10" />
+                HERE'S HOW WE CAN CONNECT
+              </p>
+
+              <div className="grid gap-5 sm:gap-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(280px,0.75fr)] lg:items-end lg:gap-12">
+                <h2
+                  id="other-ways-title"
+                  className="font-heading text-[clamp(3rem,6.2vw,6rem)] leading-[0.88] tracking-[-0.06em] text-background"
+                >
+                  More Ways to Reach Us
+                </h2>
+                <p className="max-w-[470px] font-body text-[12px] leading-7 text-background/75 sm:text-[13px] sm:leading-8 lg:pb-1">
+                  Every conversation starts somewhere. Whether you have a question, an idea, or feedback to share, there's always a way to connect with us.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-12 grid border-b border-background/20 sm:mt-14 lg:mt-16 lg:grid-cols-3">
+              <article className="grid grid-cols-[64px_minmax(0,1fr)] gap-x-4 gap-y-4 border-t border-background/20 py-7 sm:grid-cols-[84px_minmax(0,1fr)] sm:gap-x-6 sm:py-9 lg:grid-cols-1 lg:gap-y-8 lg:border-r lg:border-t-0 lg:py-2 lg:pr-8">
+                <span
+                  aria-hidden="true"
+                  className="row-span-2 font-heading text-[clamp(3.5rem,7vw,6rem)] leading-[0.78] tracking-[-0.07em] text-primary-light/60"
+                >
+                  01
+                </span>
+                <h3 className="font-heading text-[clamp(2rem,3vw,2.8rem)] leading-[0.95] tracking-[-0.035em] text-background">
+                  General Inquiries
+                </h3>
+                <p className="col-start-2 max-w-[360px] font-body text-[12px] leading-7 text-background/70 sm:text-[13px] sm:leading-8 lg:col-start-1">
+                  Have questions about WanderWay or want to learn more about what we offer? We're always open to hearing from you.
+                </p>
+              </article>
+
+              <article className="grid grid-cols-[64px_minmax(0,1fr)] gap-x-4 gap-y-4 border-t border-background/20 py-7 sm:grid-cols-[84px_minmax(0,1fr)] sm:gap-x-6 sm:py-9 lg:grid-cols-1 lg:gap-y-8 lg:border-r lg:px-8 lg:py-2">
+                <span
+                  aria-hidden="true"
+                  className="row-span-2 font-heading text-[clamp(3.5rem,7vw,6rem)] leading-[0.78] tracking-[-0.07em] text-primary-light/60"
+                >
+                  02
+                </span>
+                <h3 className="font-heading text-[clamp(2rem,3vw,2.8rem)] leading-[0.95] tracking-[-0.035em] text-background">
+                  Travel Questions
+                </h3>
+                <p className="col-start-2 max-w-[360px] font-body text-[12px] leading-7 text-background/70 sm:text-[13px] sm:leading-8 lg:col-start-1">
+                  Curious about destinations, exploring new places, or planning your next journey? We'd love to hear what's on your mind.
+                </p>
+              </article>
+
+              <article className="grid grid-cols-[64px_minmax(0,1fr)] gap-x-4 gap-y-4 border-t border-background/20 py-7 sm:grid-cols-[84px_minmax(0,1fr)] sm:gap-x-6 sm:py-9 lg:grid-cols-1 lg:gap-y-8 lg:py-2 lg:pl-8">
+                <span
+                  aria-hidden="true"
+                  className="row-span-2 font-heading text-[clamp(3.5rem,7vw,6rem)] leading-[0.78] tracking-[-0.07em] text-primary-light/60"
+                >
+                  03
+                </span>
+                <h3 className="font-heading text-[clamp(2rem,3vw,2.8rem)] leading-[0.95] tracking-[-0.035em] text-background">
+                  Feedback &amp; Ideas
+                </h3>
+                <p className="col-start-2 max-w-[360px] font-body text-[12px] leading-7 text-background/70 sm:text-[13px] sm:leading-8 lg:col-start-1">
+                  Have a suggestion, an idea, or something you'd like to see on WanderWay? Your feedback helps us grow.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
       </main>
       <Footer />
     </>
